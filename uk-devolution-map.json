@@ -1,0 +1,449 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Alcohol-specific death rates by local area across the UK, 2018 to 2024, with zoom to each nation and London.",
+  "background": "transparent",
+  "title": {
+    "text": {
+      "expr": "'Alcohol-specific deaths across the UK, period ending ' + year"
+    },
+    "subtitle": [
+      "Age-standardised rate per 100,000 people. Hover over an area for details.",
+      "Use the controls to zoom to a nation or London, and to move through the years 2018 to 2024."
+    ],
+    "anchor": "start",
+    "fontSize": 17,
+    "subtitleFontSize": 11.5,
+    "subtitlePadding": 6
+  },
+  "datasets": {
+    "capitals": [
+      {
+        "view": "uk",
+        "city": "London",
+        "lon": -0.1278,
+        "lat": 51.5074,
+        "lon2": 1.3335,
+        "lat2": 51.6675,
+        "align": "left"
+      },
+      {
+        "view": "uk",
+        "city": "Edinburgh",
+        "lon": -3.1883,
+        "lat": 55.9533,
+        "lon2": -2.3316,
+        "lat2": 56.2292,
+        "align": "left"
+      },
+      {
+        "view": "uk",
+        "city": "Cardiff",
+        "lon": -3.1791,
+        "lat": 51.4816,
+        "lon2": -4.8059,
+        "lat2": 51.1114,
+        "align": "right"
+      },
+      {
+        "view": "uk",
+        "city": "Belfast",
+        "lon": -5.9301,
+        "lat": 54.5973,
+        "lon2": -5.5918,
+        "lat2": 54.0552,
+        "align": "left"
+      },
+      {
+        "view": "scotland",
+        "city": "Edinburgh",
+        "lon": -3.1883,
+        "lat": 55.9533,
+        "lon2": -2.4755,
+        "lat2": 56.183,
+        "align": "left"
+      },
+      {
+        "view": "wales",
+        "city": "Cardiff",
+        "lon": -3.1791,
+        "lat": 51.4816,
+        "lon2": -2.9932,
+        "lat2": 51.4612,
+        "align": "left"
+      },
+      {
+        "view": "northern_ireland",
+        "city": "Belfast",
+        "lon": -5.9301,
+        "lat": 54.5973,
+        "lon2": -5.6728,
+        "lat2": 54.7745,
+        "align": "left"
+      },
+      {
+        "view": "england",
+        "city": "London",
+        "lon": -0.1278,
+        "lat": 51.5074,
+        "lon2": 1.2056,
+        "lat2": 51.6535,
+        "align": "left"
+      },
+      {
+        "view": "london",
+        "city": "Westminster",
+        "lon": -0.1278,
+        "lat": 51.5074,
+        "lon2": 0.0128,
+        "lat2": 51.6588,
+        "align": "left"
+      }
+    ]
+  },
+  "params": [
+    {
+      "name": "region",
+      "value": "uk",
+      "bind": {
+        "input": "radio",
+        "options": [
+          "uk",
+          "scotland",
+          "wales",
+          "northern_ireland",
+          "england",
+          "london"
+        ],
+        "labels": [
+          "All UK",
+          "Scotland",
+          "Wales",
+          "Northern Ireland",
+          "England",
+          "London"
+        ],
+        "name": "Zoom to: "
+      }
+    },
+    {
+      "name": "year",
+      "value": 2024,
+      "bind": {
+        "input": "range",
+        "min": 2018,
+        "max": 2024,
+        "step": 1,
+        "name": "Year (2018 to 2024): "
+      }
+    },
+    {
+      "name": "zoomScale",
+      "expr": "region === 'uk' ? 1853.4 : region === 'scotland' ? 2784.5 : region === 'wales' ? 7285.5 : region === 'northern_ireland' ? 8017.0 : region === 'england' ? 2708.2 : 26073.7"
+    },
+    {
+      "name": "zoomCenter",
+      "expr": "region === 'uk' ? [-3.4432, 55.7557] : region === 'scotland' ? [-4.6993, 57.8815] : region === 'wales' ? [-4.1604, 52.4174] : region === 'northern_ireland' ? [-6.8061, 54.6726] : region === 'england' ? [-2.2983, 52.9482] : [-0.0879, 51.4898]"
+    },
+    {
+      "name": "hover",
+      "select": {
+        "type": "point",
+        "fields": ["code"],
+        "on": "mouseover",
+        "clear": "mouseout"
+      },
+      "views": ["map_area"]
+    }
+  ],
+  "vconcat": [
+    {
+      "width": 640,
+      "height": 700,
+      "projection": {
+        "type": "mercator",
+        "scale": {"expr": "zoomScale"},
+        "center": {"expr": "zoomCenter"},
+        "translate": [320, 350]
+      },
+      "layer": [
+        {
+          "name": "map_area",
+          "data": {
+            "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/portfolio%20data/uk-devolution-data.csv",
+            "format": {
+              "type": "csv",
+              "parse": {
+                "span": "number",
+                "lon": "number",
+                "lat": "number",
+                "is_london": "boolean",
+                "rate_2018": "number",
+                "rate_2019": "number",
+                "rate_2020": "number",
+                "rate_2021": "number",
+                "rate_2022": "number",
+                "rate_2023": "number",
+                "rate_2024": "number",
+                "deaths_2018": "number",
+                "deaths_2019": "number",
+                "deaths_2020": "number",
+                "deaths_2021": "number",
+                "deaths_2022": "number",
+                "deaths_2023": "number",
+                "deaths_2024": "number",
+                "u_2018": "boolean",
+                "u_2019": "boolean",
+                "u_2020": "boolean",
+                "u_2021": "boolean",
+                "u_2022": "boolean",
+                "u_2023": "boolean",
+                "u_2024": "boolean"
+              }
+            }
+          },
+          "transform": [
+            {
+              "lookup": "code",
+              "from": {
+                "data": {
+                  "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_December_2024_Boundaries_UK_BUC/FeatureServer/0/query?where=1%3D1&outFields=LAD24CD&outSR=4326&geometryPrecision=4&f=geojson",
+                  "format": {"type": "json", "property": "features"}
+                },
+                "key": "properties.LAD24CD"
+              },
+              "as": "geo"
+            },
+            {"calculate": "datum['rate_' + year]", "as": "value"},
+            {
+              "joinaggregate": [
+                {"op": "valid", "field": "value", "as": "nvalid"}
+              ]
+            },
+            {
+              "calculate": "isValid(datum.value) ? datum.value : -1",
+              "as": "sortvalue"
+            },
+            {
+              "window": [{"op": "rank", "as": "rank"}],
+              "sort": [{"field": "sortvalue", "order": "descending"}]
+            },
+            {
+              "calculate": "isValid(datum.value) ? datum.rank + ' of ' + datum.nvalid : 'Not published'",
+              "as": "rank_text"
+            },
+            {
+              "calculate": "isValid(datum.value) ? format(datum.value, '.1f') : 'Not published (fewer than 10 deaths)'",
+              "as": "rate_text"
+            },
+            {
+              "calculate": "(year - datum.span + 1) + '–' + year + ' (' + datum.span + '-year' + (datum.nation === 'Northern Ireland' ? ', average of annual rates' : '') + ')' + (datum['u_' + year] ? '; low reliability, fewer than 20 deaths' : '')",
+              "as": "period_text"
+            },
+            {
+              "calculate": "isValid(datum['deaths_' + year]) ? format(datum['deaths_' + year], ',.0f') : '–'",
+              "as": "deaths_text"
+            },
+            {
+              "calculate": "year > 2018 && isValid(datum.value) && isValid(datum.rate_2018) ? format(datum.value - datum.rate_2018, '+.1f') : '–'",
+              "as": "change_text"
+            },
+            {
+              "filter": "region === 'uk' || (region === 'scotland' && datum.nation === 'Scotland') || (region === 'wales' && datum.nation === 'Wales') || (region === 'northern_ireland' && datum.nation === 'Northern Ireland') || (region === 'england' && datum.nation === 'England') || (region === 'london' && datum.is_london)"
+            }
+          ],
+          "mark": {
+            "type": "geoshape",
+            "stroke": "white",
+            "strokeWidth": 0.3,
+            "invalid": "show"
+          },
+          "encoding": {
+            "color": {
+              "condition": {
+                "test": "!isValid(datum.value)",
+                "value": "#cfcfcf"
+              },
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "type": "quantize",
+                "domain": [2, 37],
+                "range": ["#fee5d9", "#fcae91", "#fb6a4a", "#de2d26", "#a50f15"]
+              },
+              "legend": {
+                "orient": "right",
+                "title": "per 100,000",
+                "titleFontSize": 10,
+                "labelFontSize": 10,
+                "format": ".0f",
+                "symbolType": "square",
+                "symbolSize": 130,
+                "padding": 6
+              }
+            },
+            "tooltip": [
+              {"field": "name", "type": "nominal", "title": "Area"},
+              {"field": "nation_text", "type": "nominal", "title": "Nation"},
+              {
+                "field": "rate_text",
+                "type": "nominal",
+                "title": "Rate per 100,000"
+              },
+              {"field": "period_text", "type": "nominal", "title": "Period"},
+              {
+                "field": "change_text",
+                "type": "nominal",
+                "title": "Change since 2018"
+              },
+              {
+                "field": "deaths_text",
+                "type": "nominal",
+                "title": "Deaths in the period"
+              },
+              {
+                "field": "rank_text",
+                "type": "nominal",
+                "title": "Rank (1 = highest)"
+              }
+            ],
+            "stroke": {
+              "condition": [
+                {"param": "hover", "empty": false, "value": "#141c31"},
+                {"test": "!isValid(datum.value)", "value": "#8c8c8c"},
+                {"test": "datum.is_london", "value": "#586172"}
+              ],
+              "value": "white",
+              "legend": null
+            },
+            "strokeWidth": {
+              "condition": [
+                {"param": "hover", "empty": false, "value": 2.2},
+                {"test": "!isValid(datum.value)", "value": 0.8},
+                {"test": "datum.is_london", "value": 0.6}
+              ],
+              "value": 0.3
+            },
+            "shape": {"field": "geo", "type": "geojson"}
+          }
+        },
+        {
+          "data": {"name": "capitals"},
+          "transform": [{"filter": "datum.view === region"}],
+          "mark": {
+            "clip": true,
+            "type": "rule",
+            "stroke": "#141c31",
+            "strokeWidth": 0.9
+          },
+          "encoding": {
+            "longitude": {"field": "lon", "type": "quantitative"},
+            "latitude": {"field": "lat", "type": "quantitative"},
+            "longitude2": {"field": "lon2"},
+            "latitude2": {"field": "lat2"}
+          }
+        },
+        {
+          "data": {"name": "capitals"},
+          "transform": [{"filter": "datum.view === region"}],
+          "mark": {
+            "clip": true,
+            "type": "circle",
+            "fill": "#141c31",
+            "stroke": "white",
+            "strokeWidth": 1.2,
+            "size": 40
+          },
+          "encoding": {
+            "longitude": {"field": "lon", "type": "quantitative"},
+            "latitude": {"field": "lat", "type": "quantitative"}
+          }
+        },
+        {
+          "data": {"name": "capitals"},
+          "transform": [
+            {"filter": "datum.view === region"},
+            {"filter": "datum.align === 'left'"}
+          ],
+          "mark": {
+            "clip": true,
+            "type": "text",
+            "font": "Instrument Sans, Helvetica, Arial, sans-serif",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "fill": "#141c31",
+            "align": "left",
+            "baseline": "middle",
+            "dx": 5
+          },
+          "encoding": {
+            "longitude": {"field": "lon2", "type": "quantitative"},
+            "latitude": {"field": "lat2", "type": "quantitative"},
+            "text": {"field": "city", "type": "nominal"}
+          }
+        },
+        {
+          "data": {"name": "capitals"},
+          "transform": [
+            {"filter": "datum.view === region"},
+            {"filter": "datum.align === 'right'"}
+          ],
+          "mark": {
+            "clip": true,
+            "type": "text",
+            "font": "Instrument Sans, Helvetica, Arial, sans-serif",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "fill": "#141c31",
+            "align": "right",
+            "baseline": "middle",
+            "dx": -5
+          },
+          "encoding": {
+            "longitude": {"field": "lon2", "type": "quantitative"},
+            "latitude": {"field": "lat2", "type": "quantitative"},
+            "text": {"field": "city", "type": "nominal"}
+          }
+        }
+      ]
+    },
+    {
+      "width": 640,
+      "height": 84,
+      "data": {"values": [{}]},
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "fontSize": 9.5,
+        "font": "Instrument Sans, Helvetica, Arial, sans-serif",
+        "color": "#586172",
+        "lineBreak": "\n",
+        "lineHeight": 13
+      },
+      "encoding": {
+        "x": {"value": 0},
+        "y": {"value": 6},
+        "text": {
+          "value": "Sources: Scotland: National Records of Scotland, Alcohol-specific deaths 2024 (Table 4B). England and Wales: Office for National\nStatistics, Alcohol-specific deaths in the UK, registered in 2024 (local authority table). Northern Ireland: NISRA, Alcohol-specific\ndeaths 2024 (Tables 5 and 6). Boundaries: Office for National Statistics, Open Geography Portal, Local Authority Districts\n(December 2024) Boundaries UK BUC. Contains Ordnance Survey and ONS Intellectual Property Rights.\nRates are age-standardised (2013 European Standard Population). Scotland: five-year rates. England and Wales: three-year rates.\nNorthern Ireland: average of three annual rates. Grey: rate not published (fewer than 10 deaths)."
+        }
+      }
+    }
+  ],
+  "spacing": 8,
+  "config": {
+    "view": {"stroke": null},
+    "font": "Instrument Sans, Helvetica, Arial, sans-serif",
+    "legend": {
+      "labelFont": "Instrument Sans, Helvetica, Arial, sans-serif",
+      "titleFont": "Instrument Sans, Helvetica, Arial, sans-serif",
+      "labelColor": "#586172",
+      "titleColor": "#586172"
+    },
+    "title": {
+      "font": "Instrument Sans, Helvetica, Arial, sans-serif",
+      "subtitleFont": "Instrument Sans, Helvetica, Arial, sans-serif",
+      "color": "#141c31",
+      "subtitleColor": "#586172"
+    }
+  }
+}
