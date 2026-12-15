@@ -1,0 +1,46 @@
+view,group,gorder,label,lw,body,reg,reg_eu,prevent,prevent_eu,worry_now,worry_now_eu,worry_long,worry_long_eu,least,least_eu
+Symptoms,"Skin, eyes & hair",0,Rash,Rash,"Red or raised patches on the skin, often|across the cheeks and nose (a “butterfly”|rash) or on skin exposed to the sun.",38.7,42.6,3.2,9.2,2.8,8.3,3.3,6.6,12.0,10.5
+Symptoms,"Skin, eyes & hair",0,Sun sensitivity,Sun|sensitivity,"The skin reacts to sunlight with a rash or|burning, and sun exposure can trigger a|flare of other symptoms.",58.9,60.4,33.3,25.9,14.8,13.0,12.3,11.0,11.0,13.4
+Symptoms,"Skin, eyes & hair",0,Ulcers,Ulcers,"Painful sores, usually inside the mouth or|nose.",30.5,36.1,4.6,4.4,2.3,2.7,0.9,1.6,11.0,8.6
+Symptoms,"Skin, eyes & hair",0,Dry eyes,Dry eyes,"Eyes that feel gritty, sore or dry because|they make too few tears.",44.7,56.1,14.6,10.4,6.0,7.6,3.8,6.1,13.0,14.0
+Symptoms,"Skin, eyes & hair",0,Dry skin,Dry skin,"Skin that feels rough, flaky or itchy.",37.9,50.4,3.2,3.8,1.4,2.9,0.9,1.9,11.5,11.3
+Symptoms,"Skin, eyes & hair",0,Hair loss,Hair loss,"Thinning or patchy loss of hair, which can|happen during flares.",43.1,48.7,16.4,10.6,12.0,12.4,8.5,9.9,18.5,22.1
+Symptoms,Joints & muscles,1,Joint pain,Joint pain,"Pain, stiffness or swelling in the joints,|often in the hands, wrists and knees.",61.3,72.8,37.4,44.8,26.4,33.0,27.8,32.3,7.0,8.7
+Symptoms,Joints & muscles,1,Jaccoud arthropathy,Jaccoud|arthropathy,Bent or drifting fingers caused by loose|ligaments and tendons. The finger can|usually be straightened by hand.,7.9,9.4,1.4,3.1,2.8,3.4,3.8,4.7,6.5,3.6
+Symptoms,Joints & muscles,1,Muscle pain / weakness,Muscle pain|/ weakness,"Aching or weak muscles, which can make|climbing stairs or lifting things harder.",58.6,62.6,29.7,33.5,21.3,26.2,23.1,24.9,9.5,11.7
+Symptoms,"Fatigue, mood & brain",2,Fatigue,Fatigue,Deep tiredness that does not go away with|rest and can limit everyday life.,79.3,84.9,50.2,59.0,29.6,44.7,27.8,36.7,18.0,34.8
+Symptoms,"Fatigue, mood & brain",2,Flu-like symptoms,Flu-like|symptoms,"Fever, aches and feeling unwell without an|infection.",26.4,29.4,2.7,4.5,1.4,3.3,1.4,2.3,2.5,4.0
+Symptoms,"Fatigue, mood & brain",2,Headache,Headache,"Frequent or severe head pain, including|migraines.",49.6,49.4,18.3,17.0,13.0,12.8,10.4,10.3,11.0,8.5
+Symptoms,"Fatigue, mood & brain",2,Brain fog,Brain fog,"Trouble concentrating, remembering things or|finding the right word.",24.5,41.7,5.0,10.0,7.4,14.1,9.4,14.5,10.0,17.5
+Symptoms,"Fatigue, mood & brain",2,Depression / anxiety,Depression /|anxiety,"Low mood, worry or tension. They can come|from living with a long-term illness and can|also be linked to the disease or to|medicines such as steroids.",35.4,43.8,12.3,13.4,13.9,16.0,17.5,14.8,19.5,17.8
+Symptoms,Organs & circulation,3,Shortness of breath,Shortness of|breath,"Feeling breathless at rest or with light|effort. It can come from the lungs, the|heart or the blood, for example anaemia.",30.0,29.2,3.7,5.6,6.0,7.5,5.7,6.6,6.5,4.7
+Symptoms,Organs & circulation,3,Blood (haematologic),Blood|(haematologic),"Low red blood cells (anaemia), white blood|cells or platelets, found on blood tests.|This can bring tiredness, infections or easy|bruising.",26.2,23.6,4.6,3.0,9.3,5.5,11.3,8.4,2.5,2.2
+Symptoms,Organs & circulation,3,Raynaud,Raynaud,"Fingers or toes turn white or blue in the|cold or under stress, then red, with|numbness or pain.",27.8,35.0,2.3,5.1,1.4,3.4,0.5,3.1,4.0,5.5
+Symptoms,Organs & circulation,3,Kidney,Kidney,Inflammation of the kidneys (lupus|nephritis). It often causes no symptoms at|first and is found through urine and blood|tests.,21.0,17.0,8.2,5.3,30.6,12.0,35.8,22.8,3.0,2.3
+Symptoms,Organs & circulation,3,Chest pain,Chest pain,"Often a sharp pain when breathing in deeply,|which can come from inflammation around the|lungs or the heart.",18.3,22.7,2.3,2.8,5.6,5.4,2.8,4.8,1.5,2.7
+Symptoms,Organs & circulation,3,High blood pressure,High blood|pressure,Raised pressure in the blood vessels. It can|be linked to kidney involvement or to|steroids and strains the heart and kidneys.,15.3,20.6,1.8,2.4,6.5,4.7,4.2,5.9,2.0,2.6
+Symptoms,Organs & circulation,3,Cardiovascular,Cardiovascular,"Heart and blood-vessel problems, including a|higher long-term risk of heart attack and|stroke.",6.3,7.7,3.2,2.8,13.9,7.3,27.4,19.3,1.5,2.4
+Symptoms,Organs & circulation,3,Osteoporosis,Osteoporosis,"Thinning of the bones, so they break more|easily. It can be linked to steroids and to|inflammation.",18.0,17.2,2.7,2.9,7.4,4.8,12.3,9.1,1.5,3.7
+Unmet needs,Effectiveness,0,Efficacy on clinically measured outcomes,Efficacy on|clinically|measured|outcomes,"Treatments that improve what doctors|measure, such as blood and urine test|results.",14.0,13.9,,,,,,,,
+Unmet needs,Effectiveness,0,Efficacy on symptoms that are not measured,Efficacy on|symptoms that|are not|measured,"Treatments that ease symptoms that tests do|not capture, such as fatigue, pain or brain|fog.",18.8,25.3,,,,,,,,
+Unmet needs,Effectiveness,0,Less fatigue,Less fatigue,"Treatments or support that reduce the deep,|lasting tiredness many people live with.",41.0,53.2,,,,,,,,
+Unmet needs,Effectiveness,0,Long-term kidney protection,Long-term|kidney|protection,Protecting the kidneys from lasting damage|over many years.,22.5,19.1,,,,,,,,
+Unmet needs,Side effects and ease of use,1,Fewer steroids,Fewer|steroids,"Needing less corticosteroid medicine, which|can cause side effects when taken over a|long time.",21.0,18.8,,,,,,,,
+Unmet needs,Side effects and ease of use,1,Fewer treatment side effects,Fewer|treatment|side effects,Medicines that cause less harm or|discomfort.,23.7,23.7,,,,,,,,
+Unmet needs,Side effects and ease of use,1,Easier-to-take treatment,Easier-to-take|treatment,"Treatment that is simpler to take, with|fewer pills, injections or hospital visits.",5.5,5.4,,,,,,,,
+Unmet needs,"Access, cost and support",2,Access to existing treatments,Access to|existing|treatments,Being able to actually get treatments that|already exist.,5.2,7.7,,,,,,,,
+Unmet needs,"Access, cost and support",2,Access to non-drug treatments,Access to|non-drug|treatments,"Support that is not medicine, such as|exercise, diet advice or psychological|support.",40.4,32.0,,,,,,,,
+Unmet needs,"Access, cost and support",2,Education and access to support,Education and|access to|support,"Clear information about lupus and support|from nurses, peers or patient groups.",10.0,9.5,,,,,,,,
+Unmet needs,"Access, cost and support",2,Lower financial burden,Lower|financial|burden,"Lower costs of care, medicines, travel or|time off work.",20.7,19.8,,,,,,,,
+Unmet needs,"Access, cost and support",2,Other,Other,Any other unmet need respondents wrote in.,2.7,3.5,,,,,,,,
+Related findings,"Skin, eyes & hair",0,Skin or appearance problems,Skin or|appearance|problems,"Share who report skin changes, or changes in|how they look, that affect them.",33,,,,,,,,,
+Related findings,Joints & muscles,1,Muscle and bone pain,Muscle and|bone pain,Share reporting pain in muscles or bones.,64,,,,,,,,,
+Related findings,Joints & muscles,1,Joint pain,Joint pain,Share reporting pain in the joints.,56,,,,,,,,,
+Related findings,"Fatigue, mood & brain",2,Dizziness and fatigue (most impactful),Dizziness and|fatigue (most|impactful),Share who named dizziness or fatigue among|the symptoms that affect them most.,80,,,,,,,,,
+Related findings,"Fatigue, mood & brain",2,"Pain, confusion or memory problems","Pain,|confusion or|memory|problems","Share reporting physical pain, confusion, or|problems with concentration and memory.",31,,,,,,,,,
+Related findings,"Fatigue, mood & brain",2,Emotions hurt concentration at work,Emotions hurt|concentration|at work,Share who say their emotional state makes it|harder to concentrate at work.,82,,,,,,,,,
+Related findings,"Fatigue, mood & brain",2,Had psychological support early on,Had|psychological|support early|on,Share who had psychological support early in|the disease. Most said they were not|referred.,20,,,,,,,,,
+Related findings,Organs & circulation,3,Worried about disease progression,Worried about|disease|progression,Share who are worried that their lupus will|get worse over time.,83,,,,,,,,,
+Related findings,Organs & circulation,3,Worried about kidney complications (severe),Worried about|kidney|complications|(severe),Share of people with self-reported severe|lupus who worry about kidney problems.,60,,,,,,,,,
+Related findings,Organs & circulation,3,Worried about heart complications (severe),Worried about|heart|complications|(severe),Share of people with self-reported severe|lupus who worry about heart problems.,32,,,,,,,,,
+Related findings,Organs & circulation,3,Worried about steroids and bone loss,Worried about|steroids and|bone loss,Share worried about bone thinning as a side|effect of corticosteroid treatment.,76,,,,,,,,,
