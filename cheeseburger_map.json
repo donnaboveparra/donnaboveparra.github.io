@@ -1,0 +1,237 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_UK_2025_12.json",
+        "format": {"feature": "geog", "type": "topojson"}
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#e7e8ec",
+        "stroke": "white",
+        "strokeWidth": 0.4
+      },
+      "transform": [
+        {
+          "filter": "region === 'uk' || (region === 'scotland' && datum.properties.id[0] === 'S') || (region === 'wales' && datum.properties.id[0] === 'W') || (region === 'northern_ireland' && datum.properties.id[0] === 'N') || (region === 'england' && datum.properties.id[0] === 'E') || (region === 'london' && slice(datum.properties.id, 0, 3) === 'E09')"
+        }
+      ]
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/CTRY_UK.json",
+        "format": {"feature": "geog", "type": "topojson"}
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": null,
+        "stroke": "#141c31",
+        "strokeOpacity": 0.75,
+        "strokeWidth": 0.7
+      },
+      "transform": [
+        {
+          "filter": "region === 'uk' || (region === 'scotland' && datum.properties.id[0] === 'S') || (region === 'wales' && datum.properties.id[0] === 'W') || (region === 'northern_ireland' && datum.properties.id[0] === 'N') || (region === 'england' && datum.properties.id[0] === 'E')"
+        }
+      ]
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/cheeseburger_map_data.csv",
+        "format": {
+          "type": "csv",
+          "parse": {
+            "lat": "number",
+            "lng": "number",
+            "year": "number",
+            "price": "number"
+          }
+        }
+      },
+      "mark": {"type": "circle"},
+      "encoding": {
+        "color": {
+          "field": "vtype",
+          "scale": {
+            "domain": [
+              "Bakery & dessert",
+              "Cafe & coffee",
+              "Other",
+              "Pub & bar",
+              "Restaurant",
+              "Takeaway & fast food"
+            ],
+            "range": [
+              "#4e79a7",
+              "#f28e2b",
+              "#e15759",
+              "#76b7b2",
+              "#59a14f",
+              "#edc948"
+            ]
+          },
+          "title": "Venue type",
+          "type": "nominal"
+        },
+        "fillOpacity": {
+          "condition": {"param": "hover", "value": 0.95, "empty": false},
+          "value": 0.7
+        },
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "longitude": {"field": "lng", "type": "quantitative"},
+        "order": {
+          "field": "price",
+          "sort": "descending",
+          "type": "quantitative"
+        },
+        "size": {
+          "field": "price",
+          "legend": {
+            "values": [5, 10, 15, 20],
+            "symbolFillColor": "#666666",
+            "symbolOpacity": 0.6
+          },
+          "scale": {"type": "sqrt", "range": [8, 230], "domain": [0, 20]},
+          "title": ["Median price", "(£)"],
+          "type": "quantitative"
+        },
+        "stroke": {
+          "condition": {"param": "hover", "value": "#141c31", "empty": false},
+          "value": "white"
+        },
+        "strokeWidth": {
+          "condition": {"param": "hover", "value": 2, "empty": false},
+          "value": 0.5
+        },
+        "tooltip": [
+          {"field": "place", "title": "Location", "type": "nominal"},
+          {"field": "vtype", "title": "Venue type", "type": "nominal"},
+          {"field": "chain", "title": "Chain", "type": "nominal"},
+          {
+            "field": "price",
+            "format": ".2f",
+            "title": "Median cheeseburger (£)",
+            "type": "quantitative"
+          },
+          {"field": "n", "title": "Prices", "type": "quantitative"}
+        ]
+      },
+      "name": "view_1c50cf24b99b7971_2",
+      "transform": [
+        {
+          "calculate": "indexof(['Wales','Scotland','Northern Ireland'], datum.itl1) >= 0 ? datum.itl1 : 'England'",
+          "as": "nation"
+        },
+        {"calculate": "datum.itl1 === 'London'", "as": "is_london"},
+        {
+          "filter": "datum.year == MYear && (MType == 'All standard' ? (datum.variant != 'kids/mini' && datum.variant != 'meal / with chips') : datum.variant == MType)"
+        },
+        {
+          "filter": "region === 'uk' || (region === 'scotland' && datum.nation === 'Scotland') || (region === 'wales' && datum.nation === 'Wales') || (region === 'northern_ireland' && datum.nation === 'Northern Ireland') || (region === 'england' && datum.nation === 'England') || (region === 'london' && datum.is_london)"
+        },
+        {
+          "aggregate": [
+            {"op": "median", "field": "price", "as": "price"},
+            {"op": "count", "as": "n"}
+          ],
+          "groupby": ["venue_id", "vtype", "chain", "place", "lat", "lng"]
+        }
+      ]
+    }
+  ],
+  "height": 700,
+  "params": [
+    {
+      "name": "MYear",
+      "bind": {
+        "input": "range",
+        "max": 2026,
+        "min": 2017,
+        "name": "Year: ",
+        "step": 1
+      },
+      "value": 2026
+    },
+    {
+      "name": "MType",
+      "bind": {
+        "input": "select",
+        "options": [
+          "All standard",
+          "plain",
+          "bacon",
+          "double / triple",
+          "plant-based",
+          "spicy",
+          "kids/mini",
+          "meal / with chips"
+        ],
+        "name": "Burger type: "
+      },
+      "value": "All standard"
+    },
+    {
+      "name": "region",
+      "bind": {
+        "input": "radio",
+        "options": [
+          "uk",
+          "scotland",
+          "wales",
+          "northern_ireland",
+          "england",
+          "london"
+        ],
+        "labels": [
+          "All UK",
+          "Scotland",
+          "Wales",
+          "Northern Ireland",
+          "England",
+          "London"
+        ],
+        "name": "Zoom to: "
+      },
+      "value": "uk"
+    },
+    {
+      "name": "zoomScale",
+      "expr": "region === 'uk' ? 1853.4 : region === 'scotland' ? 2784.5 : region === 'wales' ? 7285.5 : region === 'northern_ireland' ? 8017.0 : region === 'england' ? 2708.2 : 26073.7"
+    },
+    {
+      "name": "zoomCenter",
+      "expr": "region === 'uk' ? [-3.4432, 55.7557] : region === 'scotland' ? [-4.6993, 57.8815] : region === 'wales' ? [-4.1604, 52.4174] : region === 'northern_ireland' ? [-6.8061, 54.6726] : region === 'england' ? [-2.2983, 52.9482] : [-0.0879, 51.4898]"
+    },
+    {
+      "name": "hover",
+      "select": {
+        "type": "point",
+        "clear": "mouseout",
+        "fields": ["venue_id"],
+        "on": "mouseover"
+      },
+      "views": ["view_1c50cf24b99b7971_2"]
+    }
+  ],
+  "projection": {
+    "center": {"expr": "zoomCenter"},
+    "scale": {"expr": "zoomScale"},
+    "translate": [320, 350],
+    "type": "mercator"
+  },
+  "title": {
+    "text": "Where cheeseburgers are sold, and what they cost",
+    "anchor": "start",
+    "fontSize": 17,
+    "subtitle": [
+      "One circle per venue: colour = venue type, area = median price in the chosen year.",
+      "Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ],
+    "subtitleColor": "grey",
+    "subtitleFontSize": 11.5,
+    "subtitlePadding": 6
+  },
+  "width": 640,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"
+}

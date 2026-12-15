@@ -1,0 +1,252 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "vconcat": [
+    {
+      "layer": [
+        {
+          "mark": {"type": "bar"},
+          "encoding": {
+            "color": {
+              "field": "ending",
+              "scale": {
+                "domain": ["Round (.00 / .50)", "Charm (.95 / .99)", "Other"],
+                "range": ["#1b9e77", "#d95f02", "#bbbbbb"]
+              },
+              "title": "Price ends in",
+              "type": "nominal"
+            },
+            "tooltip": [
+              {"field": "label", "title": "Price", "type": "nominal"},
+              {"field": "year", "title": "Year", "type": "ordinal"},
+              {
+                "field": "venues",
+                "title": "Venues charging it",
+                "type": "quantitative"
+              },
+              {
+                "field": "share",
+                "format": ".1%",
+                "title": "Share of listings",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "axis": {"format": "%"},
+              "field": "share",
+              "title": "Share of price listings that year (each venue counted once per price)",
+              "type": "quantitative"
+            },
+            "y": {
+              "field": "label",
+              "sort": {"field": "venues", "op": "max", "order": "descending"},
+              "title": null,
+              "type": "nominal"
+            }
+          },
+          "transform": [
+            {"calculate": "round(datum.price * 100) / 100", "as": "price_pt"},
+            {
+              "aggregate": [{"op": "count", "as": "prices"}],
+              "groupby": ["year", "price_pt", "venue_id"]
+            },
+            {
+              "aggregate": [{"op": "count", "as": "venues"}],
+              "groupby": ["year", "price_pt"]
+            },
+            {
+              "joinaggregate": [
+                {"op": "sum", "field": "venues", "as": "year_total"}
+              ],
+              "groupby": ["year"]
+            },
+            {"calculate": "datum.venues / datum.year_total", "as": "share"},
+            {"calculate": "round(datum.price_pt * 100) % 100", "as": "pence"},
+            {
+              "calculate": "(datum.pence === 0 || datum.pence === 50) ? 'Round (.00 / .50)' : (datum.pence === 95 || datum.pence === 99) ? 'Charm (.95 / .99)' : 'Other'",
+              "as": "ending"
+            },
+            {"calculate": "'£' + format(datum.price_pt, '.2f')", "as": "label"},
+            {
+              "window": [{"op": "row_number", "as": "rank"}],
+              "sort": [
+                {"field": "venues", "order": "descending"},
+                {"field": "price_pt", "order": "ascending"}
+              ],
+              "groupby": ["year"]
+            },
+            {"filter": "datum.rank <= 15"},
+            {"filter": "datum.year == PPYear"}
+          ]
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "color": "#555555",
+            "dx": 4,
+            "fontSize": 11
+          },
+          "encoding": {
+            "text": {
+              "field": "venues",
+              "format": ",.0f",
+              "type": "quantitative"
+            },
+            "x": {"field": "share", "type": "quantitative"},
+            "y": {
+              "field": "label",
+              "sort": {"field": "venues", "op": "max", "order": "descending"},
+              "type": "nominal"
+            }
+          },
+          "transform": [
+            {"calculate": "round(datum.price * 100) / 100", "as": "price_pt"},
+            {
+              "aggregate": [{"op": "count", "as": "prices"}],
+              "groupby": ["year", "price_pt", "venue_id"]
+            },
+            {
+              "aggregate": [{"op": "count", "as": "venues"}],
+              "groupby": ["year", "price_pt"]
+            },
+            {
+              "joinaggregate": [
+                {"op": "sum", "field": "venues", "as": "year_total"}
+              ],
+              "groupby": ["year"]
+            },
+            {"calculate": "datum.venues / datum.year_total", "as": "share"},
+            {"calculate": "round(datum.price_pt * 100) % 100", "as": "pence"},
+            {
+              "calculate": "(datum.pence === 0 || datum.pence === 50) ? 'Round (.00 / .50)' : (datum.pence === 95 || datum.pence === 99) ? 'Charm (.95 / .99)' : 'Other'",
+              "as": "ending"
+            },
+            {"calculate": "'£' + format(datum.price_pt, '.2f')", "as": "label"},
+            {
+              "window": [{"op": "row_number", "as": "rank"}],
+              "sort": [
+                {"field": "venues", "order": "descending"},
+                {"field": "price_pt", "order": "ascending"}
+              ],
+              "groupby": ["year"]
+            },
+            {"filter": "datum.rank <= 15"},
+            {"filter": "datum.year == PPYear"}
+          ]
+        }
+      ],
+      "height": {"step": 20},
+      "title": {
+        "text": "The 15 most common cheeseburger prices",
+        "anchor": "start",
+        "fontSize": 17,
+        "subtitle": [
+          "Number at the end of each bar = venues charging that price.",
+          "Drag the year slider. Source: LSE Growth Lab, AutoCPI (menu photos)"
+        ],
+        "subtitleFontSize": 11.5,
+        "subtitlePadding": 6
+      },
+      "width": 420
+    },
+    {
+      "mark": {"type": "bar"},
+      "encoding": {
+        "color": {
+          "field": "ending",
+          "scale": {
+            "domain": ["Round (.00 / .50)", "Charm (.95 / .99)", "Other"],
+            "range": ["#1b9e77", "#d95f02", "#bbbbbb"]
+          },
+          "title": "Price ends in",
+          "type": "nominal"
+        },
+        "opacity": {
+          "condition": {"test": "datum.year == PPYear", "value": 1},
+          "value": 0.45
+        },
+        "order": {"field": "ending", "sort": "ascending", "type": "nominal"},
+        "tooltip": [
+          {"field": "year", "type": "ordinal"},
+          {"field": "ending", "title": "Price ends in", "type": "nominal"},
+          {"field": "share", "format": ".1%", "type": "quantitative"}
+        ],
+        "x": {
+          "axis": {"labelAngle": 0},
+          "field": "year",
+          "title": null,
+          "type": "ordinal"
+        },
+        "y": {
+          "axis": {"format": "%"},
+          "field": "share",
+          "title": "Share of all price listings",
+          "type": "quantitative"
+        }
+      },
+      "height": 150,
+      "title": {
+        "text": "Round endings now make up almost half of all prices",
+        "anchor": "start",
+        "fontSize": 17,
+        "subtitle": "Up from about a third in 2017. The selected year is highlighted.",
+        "subtitleFontSize": 11.5,
+        "subtitlePadding": 6
+      },
+      "width": 420,
+      "transform": [
+        {"calculate": "round(datum.price * 100) / 100", "as": "price_pt"},
+        {
+          "aggregate": [{"op": "count", "as": "prices"}],
+          "groupby": ["year", "price_pt", "venue_id"]
+        },
+        {
+          "aggregate": [{"op": "count", "as": "venues"}],
+          "groupby": ["year", "price_pt"]
+        },
+        {
+          "joinaggregate": [
+            {"op": "sum", "field": "venues", "as": "year_total"}
+          ],
+          "groupby": ["year"]
+        },
+        {"calculate": "datum.venues / datum.year_total", "as": "share"},
+        {"calculate": "round(datum.price_pt * 100) % 100", "as": "pence"},
+        {
+          "calculate": "(datum.pence === 0 || datum.pence === 50) ? 'Round (.00 / .50)' : (datum.pence === 95 || datum.pence === 99) ? 'Charm (.95 / .99)' : 'Other'",
+          "as": "ending"
+        },
+        {
+          "aggregate": [{"op": "sum", "field": "venues", "as": "venues"}],
+          "groupby": ["year", "ending"]
+        },
+        {
+          "joinaggregate": [
+            {"op": "sum", "field": "venues", "as": "year_total"}
+          ],
+          "groupby": ["year"]
+        },
+        {"calculate": "datum.venues / datum.year_total", "as": "share"}
+      ]
+    }
+  ],
+  "params": [
+    {
+      "name": "PPYear",
+      "bind": {
+        "input": "range",
+        "max": 2026,
+        "min": 2017,
+        "name": "Year: ",
+        "step": 1
+      },
+      "value": 2026
+    }
+  ],
+  "resolve": {"scale": {"color": "shared"}},
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "data": {
+    "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/cheeseburger_price_data.csv",
+    "format": {"type": "csv", "parse": {"year": "number", "price": "number"}}
+  }
+}
