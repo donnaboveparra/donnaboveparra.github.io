@@ -59,8 +59,8 @@
       <li><a href="#cc7"><span class="cc">CC7</span> Maps</a></li>
       <li><a href="#cc8"><span class="cc">CC8</span> Big data</a></li>
       <li><a href="#cc9"><span class="cc">CC9</span> Interactive charts</a></li>
-      <li class="upcoming"><a href="#cc10"><span class="cc">CC10</span> Challenge 10</a></li>
-      <li class="upcoming"><a href="#cc11"><span class="cc">CC11</span> Challenge 11</a></li>
+      <li><a href="#cc10"><span class="cc">CC10</span> Advanced analytics</a></li>
+      <li><a href="#cc10.1"><span class="cc">CC10.1</span> Machine learning</a></li>
     </ul>
   </nav>
 
@@ -389,7 +389,7 @@
           <p>It is time to change how we view and support invisible illnesses, both as compassionate human beings and as a society. Empathy starts with listening and believing someone when they say they are unwell, even if they "look fine." 
              At the same time, our workplaces, healthcare systems, and disability policies must evolve to recognize the unpredictable, fluctuating nature of Lupus.</p>
           <p>Raising awareness isn't just about understanding a medical diagnosis; it is about ensuring that people living with autoimmune diseases are met with dignity and meaningful support.</p>
-          <p><strong>Disclaimer:</strong> Individual patient data is not publicly available because of privacy protections. The charts use published aggregated figures in academic papers and reports. These are survey responses from self-selected Italian participants, not estimates across the Italian population.</p>
+             <p><strong>Disclaimer:</strong> Individual patient data is not publicly available because of privacy protections. The charts use published aggregated figures in academic papers and reports. These are survey responses from self-selected Italian participants, not estimates across the Italian population.</p>
           <p><strong>Reflection:</strong> Putting this together made me realize how scarce data really is. Perhaps, making more of it accessible, respecting the necessary safeguards, could be key to raising real awareness.</p>
           <p><strong>Data sources:</strong>
           <a href="https://www.lupus-europe.org/wp-content/uploads/2025/11/SKS2024-ITALY.pdf">Lupus Europe Swiss Knife Survey 2024</a> (Italy, 442 respondents);
@@ -419,47 +419,44 @@
       </section>
     </article>
 
-    <!-- ==========================================================
-         CC10 to CC11: ready for your next challenges.
-
-         For each one:
-           1. Replace "Challenge N" and the text with your own.
-           2. Put your chart file in the script at the bottom
-              (the lines are already there, commented out).
-           3. Remove class="upcoming" from the <article> and from
-              its link in the index at the top.
-           4. Remove class="pending" from the <figure>.
-
-         Need a second chart in one challenge? Copy a whole
-         <section class="piece">...</section> block and give its
-         <figure> the next free number (Location20, Location21...).
-         ========================================================== -->
-
-    <article class="challenge upcoming" id="cc10">
+   <!-- ===================== CC10 ===================== -->
+   
+   <article class="challenge" id="cc10">
       <header class="challenge-head">
-        <h2><span class="cc">CC10</span>Challenge 10</h2>
-        <p>One line describing this challenge</p>
+        <h2><span class="cc">CC10</span>Advanced Analytics</h2>
+        <p>Produce a chart that uses more advanced analytics than standard line,
+           bar or scatter charts.</p>
       </header>
       <section class="piece">
         <div class="chart-description">
-          <h3>Section 1: Title of your chart</h3>
-          <p>What this chart shows.</p>
+          <h3>Section 1: A dictionary of phrases during Obama's Presidency </h3>
+          <p>I used Beautiful Soup to scrape the transcripts of the 51 speeches, and grouped the phrases by theme.</p>
+          <p>Source: <a href="https://data.millercenter.org/index.html">Miller Center of Public Affairs, University of Virginia. "Presidential Speeches."</a> Accessed December 15, 2022.</p>
+          <p>The heatmap helps to count when each phrase was used by President Obama from 2008-2017 across 51 speeches.</p>
         </div>
-        <figure id="Location18" class="pending"></figure>
+        <figure id="Location20"></figure>
+        <figure id="Location21"></figure>
       </section>
     </article>
 
-    <article class="challenge upcoming" id="cc11">
+    <!-- ===================== CC10.1 ===================== -->
+
+    <article class="challenge" id="cc10.1">
       <header class="challenge-head">
-        <h2><span class="cc">CC11</span>Challenge 11</h2>
-        <p>One line describing this challenge</p>
+        <h2><span class="cc">CC10.1</span>Machine learning</h2>
+        <p>Conduct an applied data analysis using any of the machine learning (ML)
+           techniques</p>
       </header>
       <section class="piece">
         <div class="chart-description">
-          <h3>Section 1: Title of your chart</h3>
-          <p>What this chart shows.</p>
+          <h3>Section 2: Visualizing GDP per capita across Italian regions using a supervised technique (Regression) </h3>
+          <p>Hypothesis: Regions with high GDP per capita are expected to have lower unemployment and poverty, higher tertiary education enrollment, greater tourism intensity and R&D investment.</p>
+          <p>Finding: Poverty, unemployment and tourism are key predictors of Italian regional prosperity. Regions exhibit substantial disparities, with the North outperforming the South, where Bolzano is an outlier.</p>
+          <p>Notebook: <a href="https://colab.research.google.com/drive/1OoTloEm2G6C3SHKXVM8ZeoHRIbsH1ZK2?usp=sharing">Google Colab link</a>.</p>
         </div>
-        <figure id="Location19" class="pending"></figure>
+        <figure id="Location22"></figure>
+        <figure id="Location23"></figure>
+        <figure id="Location24"></figure>
       </section>
     </article>
 
@@ -553,15 +550,22 @@ vegaEmbed('#Location18', figure_18_spec);
 let figure_19_spec = "lupus-chart-2.json";
 vegaEmbed('#Location19', figure_19_spec);
 
-/* ---------- CC10 to CC11 ----------
+let figure_20_spec = "obama_heatmap.json";
+vegaEmbed('#Location20', figure_20_spec);
 
-let figure_21_spec = "your-cc10-chart.json";
+let figure_21_spec = "obama_top_phrases.json";
 vegaEmbed('#Location21', figure_21_spec);
 
-let figure_22_spec = "your-cc11-chart.json";
+let figure_22_spec = "italy_regions_differ.json";
 vegaEmbed('#Location22', figure_22_spec);
 
----------------------------------------------------------------------- */
+let figure_23_spec = "italy_input_panels.json";
+vegaEmbed('#Location23', figure_23_spec);
+
+let figure_24_spec = "italy_actual_vs_predicted.json";
+vegaEmbed('#Location24', figure_24_spec);
+
+/* ---------------------------------------------------------------------- */
 
 </script>
 
