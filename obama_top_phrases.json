@@ -1,0 +1,700 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "config": {
+    "view": {
+      "continuousHeight": 300,
+      "continuousWidth": 300
+    }
+  },
+  "datasets": {
+    "data-397921bb8280d7a494ce99c76f1fcc38": [
+      {
+        "mentions": 489,
+        "phrases": 9,
+        "theme": "Domestic policy",
+        "top_phrase": "health care"
+      },
+      {
+        "mentions": 630,
+        "phrases": 12,
+        "theme": "Economy",
+        "top_phrase": "deficit / debt"
+      },
+      {
+        "mentions": 219,
+        "phrases": 9,
+        "theme": "Rhetoric & identity",
+        "top_phrase": "folks"
+      },
+      {
+        "mentions": 195,
+        "phrases": 4,
+        "theme": "Rights & politics",
+        "top_phrase": "immigration"
+      },
+      {
+        "mentions": 1092,
+        "phrases": 12,
+        "theme": "Security & foreign policy",
+        "top_phrase": "afghanistan"
+      },
+      {
+        "mentions": 250,
+        "phrases": 5,
+        "theme": "Values & vision",
+        "top_phrase": "peace"
+      }
+    ],
+    "data-d1c6874495c826668809b6a71f68f2ba": [
+      {
+        "mentions": 5,
+        "per_1k": 0.02403857710854379,
+        "phrase": "a nation of immigrants",
+        "speeches": 4,
+        "theme": "Values & vision"
+      },
+      {
+        "mentions": 25,
+        "per_1k": 0.12019288554271895,
+        "phrase": "affordable care act",
+        "speeches": 13,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 188,
+        "per_1k": 0.9038504992812465,
+        "phrase": "afghanistan",
+        "speeches": 28,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 24,
+        "per_1k": 0.1153851701210102,
+        "phrase": "african american / black community",
+        "speeches": 7,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 129,
+        "per_1k": 0.6201952894004298,
+        "phrase": "al qaeda / bin laden",
+        "speeches": 19,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 50,
+        "per_1k": 0.2403857710854379,
+        "phrase": "arab spring",
+        "speeches": 10,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 4,
+        "per_1k": 0.01923086168683503,
+        "phrase": "arc of history",
+        "speeches": 3,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 19,
+        "per_1k": 0.0913465930124664,
+        "phrase": "auto industry",
+        "speeches": 10,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 14,
+        "per_1k": 0.06730801590392262,
+        "phrase": "background checks",
+        "speeches": 4,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 44,
+        "per_1k": 0.21153947855518537,
+        "phrase": "china / asia-pacific",
+        "speeches": 19,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 66,
+        "per_1k": 0.31730921783277805,
+        "phrase": "civil rights / race",
+        "speeches": 19,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 83,
+        "per_1k": 0.3990403800018269,
+        "phrase": "clean energy / climate",
+        "speeches": 21,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 23,
+        "per_1k": 0.11057745469930144,
+        "phrase": "common ground",
+        "speeches": 18,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 59,
+        "per_1k": 0.2836552098808167,
+        "phrase": "courage",
+        "speeches": 30,
+        "theme": "Values & vision"
+      },
+      {
+        "mentions": 136,
+        "per_1k": 0.6538492973523912,
+        "phrase": "deficit / debt",
+        "speeches": 27,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 21,
+        "per_1k": 0.10096202385588392,
+        "phrase": "ending the war",
+        "speeches": 10,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 12,
+        "per_1k": 0.0576925850605051,
+        "phrase": "equal pay",
+        "speeches": 7,
+        "theme": "Rights & politics"
+      },
+      {
+        "mentions": 25,
+        "per_1k": 0.12019288554271895,
+        "phrase": "fair shot / fair share",
+        "speeches": 11,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 34,
+        "per_1k": 0.1634623243380978,
+        "phrase": "financial crisis",
+        "speeches": 22,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 107,
+        "per_1k": 0.5144255501228372,
+        "phrase": "folks",
+        "speeches": 28,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 16,
+        "per_1k": 0.07692344674734013,
+        "phrase": "foreclosure / housing",
+        "speeches": 9,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 29,
+        "per_1k": 0.13942374722955397,
+        "phrase": "future",
+        "speeches": 17,
+        "theme": "Values & vision"
+      },
+      {
+        "mentions": 36,
+        "per_1k": 0.1730777551815153,
+        "phrase": "gridlock / partisanship",
+        "speeches": 19,
+        "theme": "Rights & politics"
+      },
+      {
+        "mentions": 13,
+        "per_1k": 0.06250030048221386,
+        "phrase": "guantanamo / torture",
+        "speeches": 9,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 18,
+        "per_1k": 0.08653887759075765,
+        "phrase": "gun violence",
+        "speeches": 7,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 237,
+        "per_1k": 1.1394285549449756,
+        "phrase": "health care",
+        "speeches": 27,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 117,
+        "per_1k": 0.5625027043399247,
+        "phrase": "immigration",
+        "speeches": 25,
+        "theme": "Rights & politics"
+      },
+      {
+        "mentions": 63,
+        "per_1k": 0.30288607156765174,
+        "phrase": "inequality / minimum wage",
+        "speeches": 12,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 36,
+        "per_1k": 0.1730777551815153,
+        "phrase": "infrastructure",
+        "speeches": 20,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 156,
+        "per_1k": 0.7500036057865662,
+        "phrase": "iran / nuclear",
+        "speeches": 23,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 179,
+        "per_1k": 0.8605810604858678,
+        "phrase": "iraq",
+        "speeches": 24,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 26,
+        "per_1k": 0.12500060096442772,
+        "phrase": "let me be clear",
+        "speeches": 19,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 30,
+        "per_1k": 0.14423146265126274,
+        "phrase": "lgbt / marriage equality",
+        "speeches": 17,
+        "theme": "Rights & politics"
+      },
+      {
+        "mentions": 57,
+        "per_1k": 0.27403977903739923,
+        "phrase": "manufacturing",
+        "speeches": 14,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 111,
+        "per_1k": 0.5336564118096722,
+        "phrase": "middle class",
+        "speeches": 26,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 6,
+        "per_1k": 0.02884629253025255,
+        "phrase": "more perfect union",
+        "speeches": 5,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 154,
+        "per_1k": 0.7403881749431488,
+        "phrase": "peace",
+        "speeches": 31,
+        "theme": "Values & vision"
+      },
+      {
+        "mentions": 12,
+        "per_1k": 0.0576925850605051,
+        "phrase": "recovery act / stimulus",
+        "speeches": 4,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 44,
+        "per_1k": 0.21153947855518537,
+        "phrase": "russia / ukraine",
+        "speeches": 21,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 9,
+        "per_1k": 0.043269438795378826,
+        "phrase": "second amendment / gun owners",
+        "speeches": 4,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 18,
+        "per_1k": 0.08653887759075765,
+        "phrase": "self-evident / created equal",
+        "speeches": 10,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 3,
+        "per_1k": 0.014423146265126275,
+        "phrase": "shared interests",
+        "speeches": 3,
+        "theme": "Values & vision"
+      },
+      {
+        "mentions": 13,
+        "per_1k": 0.06250030048221386,
+        "phrase": "shootings",
+        "speeches": 8,
+        "theme": "Domestic policy"
+      },
+      {
+        "mentions": 84,
+        "per_1k": 0.40384809542353567,
+        "phrase": "small business",
+        "speeches": 22,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 31,
+        "per_1k": 0.14903917807297148,
+        "phrase": "syria",
+        "speeches": 8,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 92,
+        "per_1k": 0.44230981879720577,
+        "phrase": "terror",
+        "speeches": 25,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 9,
+        "per_1k": 0.043269438795378826,
+        "phrase": "that's who we are",
+        "speeches": 8,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 145,
+        "per_1k": 0.69711873614777,
+        "phrase": "troops / veterans",
+        "speeches": 28,
+        "theme": "Security & foreign policy"
+      },
+      {
+        "mentions": 37,
+        "per_1k": 0.17788547060322404,
+        "phrase": "wall street / dodd-frank",
+        "speeches": 15,
+        "theme": "Economy"
+      },
+      {
+        "mentions": 14,
+        "per_1k": 0.06730801590392262,
+        "phrase": "we, the people",
+        "speeches": 7,
+        "theme": "Rhetoric & identity"
+      },
+      {
+        "mentions": 12,
+        "per_1k": 0.0576925850605051,
+        "phrase": "yes we can",
+        "speeches": 4,
+        "theme": "Rhetoric & identity"
+      }
+    ]
+  },
+  "hconcat": [
+    {
+      "data": {
+        "name": "data-397921bb8280d7a494ce99c76f1fcc38"
+      },
+      "encoding": {
+        "color": {
+          "field": "theme",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "Economy",
+              "Domestic policy",
+              "Security & foreign policy",
+              "Rhetoric & identity",
+              "Values & vision",
+              "Rights & politics"
+            ],
+            "scheme": "tableau10"
+          },
+          "type": "nominal"
+        },
+        "opacity": {
+          "condition": {
+            "param": "pick",
+            "value": 1
+          },
+          "value": 0.3
+        },
+        "tooltip": [
+          {
+            "field": "theme",
+            "title": "Theme (click)",
+            "type": "nominal"
+          },
+          {
+            "field": "mentions",
+            "title": "Total mentions",
+            "type": "quantitative"
+          },
+          {
+            "field": "phrases",
+            "title": "Phrases in the theme",
+            "type": "quantitative"
+          },
+          {
+            "field": "top_phrase",
+            "title": "Most mentions",
+            "type": "nominal"
+          }
+        ],
+        "x": {
+          "field": "mentions",
+          "title": "Total mentions (all phrases in the theme)",
+          "type": "quantitative"
+        },
+        "y": {
+          "axis": {
+            "labelLimit": 170
+          },
+          "field": "theme",
+          "sort": "-x",
+          "title": null,
+          "type": "nominal"
+        }
+      },
+      "height": 300,
+      "mark": {
+        "cursor": "pointer",
+        "type": "bar"
+      },
+      "name": "view_c8630f3c92e6e027_0",
+      "width": 170
+    },
+    {
+      "data": {
+        "name": "data-d1c6874495c826668809b6a71f68f2ba"
+      },
+      "height": 300,
+      "layer": [
+        {
+          "encoding": {
+            "color": {
+              "field": "theme",
+              "legend": null,
+              "scale": {
+                "domain": [
+                  "Economy",
+                  "Domestic policy",
+                  "Security & foreign policy",
+                  "Rhetoric & identity",
+                  "Values & vision",
+                  "Rights & politics"
+                ],
+                "scheme": "tableau10"
+              },
+              "type": "nominal"
+            },
+            "stroke": {
+              "condition": {
+                "test": "datum.rank == 1",
+                "value": "#222"
+              },
+              "value": "transparent"
+            },
+            "strokeWidth": {
+              "value": 2
+            },
+            "tooltip": [
+              {
+                "field": "phrase",
+                "title": "Phrase",
+                "type": "nominal"
+              },
+              {
+                "field": "theme",
+                "title": "Theme",
+                "type": "nominal"
+              },
+              {
+                "field": "mentions",
+                "title": "Mentions",
+                "type": "quantitative"
+              },
+              {
+                "field": "speeches",
+                "title": "Speeches using it",
+                "type": "quantitative"
+              },
+              {
+                "field": "per_1k",
+                "format": ".2f",
+                "title": "Per 1,000 words",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "field": "value",
+              "title": "The measure chosen in the dropdown above",
+              "type": "quantitative"
+            },
+            "y": {
+              "axis": {
+                "labelLimit": 150,
+                "minExtent": 150
+              },
+              "field": "phrase",
+              "sort": "-x",
+              "title": null,
+              "type": "nominal"
+            }
+          },
+          "mark": {
+            "type": "bar"
+          },
+          "transform": [
+            {
+              "filter": {
+                "param": "pick"
+              }
+            },
+            {
+              "as": "value",
+              "calculate": "rank_by == \"Speeches using it\" ? datum.speeches : (rank_by == \"Per 1,000 words\" ? datum.per_1k : datum.mentions)"
+            },
+            {
+              "sort": [
+                {
+                  "field": "value",
+                  "order": "descending"
+                },
+                {
+                  "field": "phrase",
+                  "order": "ascending"
+                }
+              ],
+              "window": [
+                {
+                  "as": "rank",
+                  "field": "",
+                  "op": "row_number"
+                }
+              ]
+            },
+            {
+              "filter": "datum.rank <= 15"
+            }
+          ]
+        },
+        {
+          "encoding": {
+            "text": {
+              "field": "text",
+              "type": "nominal"
+            },
+            "x": {
+              "value": 0
+            },
+            "y": {
+              "value": 0
+            }
+          },
+          "mark": {
+            "align": "left",
+            "baseline": "bottom",
+            "dy": -8,
+            "fontSize": 12,
+            "fontWeight": "bold",
+            "type": "text"
+          },
+          "transform": [
+            {
+              "filter": {
+                "param": "pick"
+              }
+            },
+            {
+              "as": "value",
+              "calculate": "rank_by == \"Speeches using it\" ? datum.speeches : (rank_by == \"Per 1,000 words\" ? datum.per_1k : datum.mentions)"
+            },
+            {
+              "sort": [
+                {
+                  "field": "value",
+                  "order": "descending"
+                },
+                {
+                  "field": "phrase",
+                  "order": "ascending"
+                }
+              ],
+              "window": [
+                {
+                  "as": "rank",
+                  "field": "",
+                  "op": "row_number"
+                }
+              ]
+            },
+            {
+              "filter": "datum.rank <= 15"
+            },
+            {
+              "filter": "datum.rank == 1"
+            },
+            {
+              "as": "text",
+              "calculate": "\"Most used: \" + datum.phrase + \" (\" + datum.theme + \", \" + (rank_by == \"Per 1,000 words\" ? format(datum.value, \".2f\") + \" per 1,000 words\" : format(datum.value, \",d\") + (rank_by == \"Speeches using it\" ? \" speeches\" : \" mentions\")) + \")\""
+            }
+          ]
+        }
+      ],
+      "width": 360
+    }
+  ],
+  "params": [
+    {
+      "name": "pick",
+      "select": {
+        "fields": [
+          "theme"
+        ],
+        "type": "point"
+      },
+      "value": null,
+      "views": [
+        "view_c8630f3c92e6e027_0"
+      ]
+    },
+    {
+      "bind": {
+        "input": "select",
+        "name": "Rank phrases by: ",
+        "options": [
+          "Total mentions",
+          "Speeches using it",
+          "Per 1,000 words"
+        ]
+      },
+      "name": "rank_by",
+      "value": "Total mentions"
+    }
+  ],
+  "spacing": 20,
+  "title": {
+    "offset": 28,
+    "subtitle": [
+      "Click a theme to see its phrases (shift-click for several, double-click to reset). Outlined bar: the most used",
+      "Choose what 'most used' means with the dropdown. All 51 speeches. Source: Presidential Speeches, Miller Center (University of Virginia)"
+    ],
+    "text": "The most-used phrases, by theme"
+  }
+}
