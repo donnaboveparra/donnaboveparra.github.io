@@ -6,6 +6,11 @@
   <title>Oro Negro: Mapping the geography of Venezuela’s oil</title>
   <meta name="description" content="An exploratory analysis of Venezuela’s oil: where it is, how it is refined, and whether the electrical grid can support such operations.">
   <meta name="theme-color" content="#ffffff">
+  <!-- Adding the page in Spanish and setting English as the default -->
+  <link rel="canonical" href="https://donnaboveparra.github.io/">
+  <link rel="alternate" hreflang="en" href="https://donnaboveparra.github.io/">
+  <link rel="alternate" hreflang="es" href="https://donnaboveparra.github.io/index-es.html">
+  <link rel="alternate" hreflang="x-default" href="https://donnaboveparra.github.io/">
   <!-- FAVICON: yellow silhouette of Venezuela -->
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/venezuela-favicon-32.png">
@@ -23,79 +28,48 @@
 <header class="wrap top">
   <a class="brand" href="#">Donnatella Bove Parra</a>
   <nav aria-label="Links">
+    <a href="index-es.html" hreflang="es" lang="es">Español</a>
     <a href="https://www.linkedin.com/in/donnatella-bove-parra/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     <a href="https://github.com/donnaboveparra" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://donnaboveparra.github.io/portfolio" target="_blank" rel="noopener noreferrer">Portfolio</a>
   </nav>
 </header>
  
 <main>
  
   <!-- ===================== TITLE ===================== -->
-  <section class="wrap hero">
-    <h1>Oro Negro:<br> Mapping the geography of Venezuela’s oil</h1>
-    <div class="deck">
-      <p>Venezuela has long been a subject of media attention. However, starting in early 2026, the focus shifted: it is now primarily centered on our vast endowment of resources. Indeed, we possess the world’s largest proven oil reserves, exceeding 303 billion barrels. However, not everyone is familiar with the story of our oil–and the pride Venezuelans take in our heritage–nor where the oil is located, how it is refined, or whether our electrical grid is capable of supporting such operations.</p>
-      <p>I decided to conduct an exploratory analysis to gather all relevant information in one place. The project’s objective is to provide a resource that allows for the mapping of these assets, the monitoring of system operations, and to raise awareness regarding existing limitations, as well as how these might be addressed.</p>
+  <!-- ===================== OPENING: only the title and the flag strips ===================== -->
+  <section class="hero2" id="top">
+    <div class="copy"><h1>Oro Negro</h1><p class="sub">Mapping the geography of Venezuela’s oil</p></div>
+    <div class="band2" aria-hidden="true">
+      <div class="z2" style="--a:#FFC400;--b:#C99A00"></div>
+      <div class="z2" style="--a:#3F7BFF;--b:#1F4FC4"><span class="starsb"></span></div>
+      <div class="z2" style="--a:#E02B35;--b:#A5161F"></div>
     </div>
   </section>
- 
-  <!-- ===================== A BRIEF HISTORY (the Cruz-Diez side, two photographs and a quotation) ===================== -->
-  <section class="wrap aims" id="history">
-    <div class="aims-grid">
-      <div class="side" aria-hidden="true">
-        <div class="z" style="--accent: var(--yellow)"></div>
-        <div class="z" style="--accent: var(--blue)"><span class="stars" aria-hidden="true"></span></div>
-        <div class="z" style="--accent: var(--red)"></div>
-      </div>
-      <div class="text">
-        <h2>A brief history</h2>
-        <p class="history-lede">The two most famous and consequential oil blowouts (<i>reventones</i>) in Venezuela’s history occurred in Zulia State in the early 1900s, shaping the country’s economic and social trajectory.</p>
- 
-        <!-- Photographs: small, rectangular, with the place and year underneath and a link to where each one comes from. -->
-        <div class="figs">
-          <figure class="photo">
-            <img src="zumaque-1.jpg.webp" width="472" height="718"
-                 alt="Black-and-white photograph of the Zumaque I well, with oil spouting from the top of a wooden derrick, at Mene Grande in 1914.">
-            <figcaption>
-              <span class="place">Zumaque I (MG-1), Mene Grande, 1914</span>
-              <a href="https://primeraedicioncol.com/un-31-de-julio-de-1914-revento-el-zumaque-i-en-mene-grande/" target="_blank" rel="noopener noreferrer">Source: Primera Edición</a>
-            </figcaption>
-          </figure>
-          <figure class="photo">
-            <img src="barroso-2.jpg" width="400" height="624"
-                 alt="Black-and-white photograph of a tall column of oil gushing into the sky from the Barroso 2 well at Cabimas in 1922.">
-            <figcaption>
-              <span class="place">Barroso 2 (R4), Cabimas, 1922</span>
-              <a href="https://es.wikipedia.org/wiki/Archivo:Reventon_del_pozo_Barrosos_n%C2%BA2_1922.jpg" target="_blank" rel="noopener noreferrer">Source: Wikipedia</a>
-            </figcaption>
-          </figure>
-          <figure class="quote">
-            <!-- a wide card for larger screens, and a taller one with bigger type for phones -->
-            <picture>
-              <source media="(max-width: 600px)" srcset="constitution-articles-12-13-tall.png" width="1000" height="1156">
-              <img src="constitution-articles-12-13.png" width="1400" height="634"
-                   alt="“Mineral and hydrocarbon deposits of any nature that exist within the territory of [Venezuela], beneath the territorial seabed, within the exclusive economic zone and on the continental shelf, are the property of the Republic, are of public domain, and therefore inalienable and not transferable.” – Constitution of the Bolivarian Republic of Venezuela, art. 12">
-            </picture>
-            <figcaption>
-              <a href="https://constituteproject.org/constitution/Venezuela_2009?lang=en" target="_blank" rel="noopener noreferrer">Source: Constitute Project (English translation)</a>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </div>
-  </section>
- 
+
+  <!-- ===================== INTRODUCTION + PICTURES ===================== -->
+  <section class="st3" id="intro" aria-label="Introduction"><div class="tr3" data-n="6" style="--n:6"><div class="txt"><div class="lc"><div class="lci"><p>Following the reactivation of the Venezuelan oil industry in 2026, I decided to conduct an exploratory analysis to gather all relevant information in one place.</p><p>At the heart of this project rests the desire to map our endowment and where it is refined, track the concessions, raise awareness regarding electrical constraints and offering a potential proposal for the future.</p></div></div>
+  <div class="sp" aria-hidden="true"></div><div class="steps"><div class="stp" data-c="3" style="--c:3"><div class="stp-in"><p>Following the reactivation of the Venezuelan oil industry in 2026, I decided to conduct an exploratory analysis to gather all relevant information in one place.</p></div></div><div class="stp" data-c="3" style="--c:3"><div class="stp-in"><p>At the heart of this project rests the desire to map our endowment and where it is refined, track the concessions, raise awareness regarding electrical constraints and offering a potential proposal for the future.</p></div></div></div></div>
+  <div class="pic"><div class="sg3"><div class="lay on" data-i="0"><img alt="Oil tanker passing the Maracaibo bridge, with two people paddling a canoe in the foreground." src="foto-puente.jpg" width="1000" height="1226" style="--fp:75% 70%;--fpm:50% 70%"><div class="cap"><b>Oil tanker passing the Maracaibo bridge</b><a href="https://www.facebook.com/perfoblogger/photos/woman_drilling-buque-petrolero-pasando-por-el-puente-de-maracaibo-venezuela-herm/3169318823121274/" target="_blank" rel="noopener noreferrer">Source: Perfoblogger (Facebook)</a></div></div><div class="lay" data-i="1"><img alt="A person leans on a wall by Lake Maracaibo, with oil platforms standing in the water behind." src="foto-cabimas.jpg" width="878" height="585" style="--fp:0% 50%;--fpm:10% 50%" loading="lazy"><div class="cap"><b>A person waits in front of Lake Maracaibo, where oil platforms can be seen in Cabimas, Venezuela</b>EFE / Henry Chirinos · <a href="https://latinamericanpost.com/es/economia/los-suenos-petroleros-de-venezuela-se-enfrentan-a-la-realidad-tras-la-captura-dramatica-de-maduro-por-trump/" target="_blank" rel="noopener noreferrer">Via Latin American Post</a></div></div><div class="lay" data-i="2"><img alt="Hands covered in thick black crude oil." src="foto-manos.jpg" width="1280" height="720" style="--fp:62% 50%;--fpm:60% 50%" loading="lazy"><div class="cap"><b>Oil spills in Lake Maracaibo affect six Venezuelan municipalities</b><a href="https://www.ansalatina.com/americalatina/noticia/latinoamerica/2026/10/02/derrames-petroleros-en-lago-de-maracaibo-afectan-a-6-municipios-venezolanos_5247cbc6-d3ec-429d-adae-132605f7d10f.html" target="_blank" rel="noopener noreferrer">Source: ANSA Latina</a></div></div><div class="lay" data-i="3"><img alt="Aerial view of Lake Maracaibo with a dark oil slick spreading across green-blue water near the shore." src="foto-lago.jpg" width="1200" height="675" style="--fp:40% 50%;--fpm:35% 50%" loading="lazy"><div class="cap"><b>Aerial view of Lake Maracaibo</b>Ariana Cubillos (AP) · <a href="https://elpais.com/internacional/2023-09-17/el-lago-maracaibo-entra-en-cuidados-intensivos.html" target="_blank" rel="noopener noreferrer">Via El País</a></div></div><div class="lay" data-i="4"><img alt="An oil drilling rig on Lake Maracaibo at sunset, with boats in the distance." src="foto-lago1.jpg" width="1080" height="607" style="--fp:30% 50%;--fpm:30% 50%" loading="lazy"><div class="cap"><b>An oil rig on Lake Maracaibo at sunset</b><a href="https://www.eluniversal.com/economia/245958/nabep-firmara-acuerdo-por-mas-de-100-millones-de-dolares-para-dragar-el-lago-de-maracaibo" target="_blank" rel="noopener noreferrer">Source: El Universal</a></div></div><div class="lay" data-i="5"><img alt="Oil pumpjacks in a field at sunset, with the Venezuelan flag flying on a pole." src="foto-venezuela.jpg" width="1500" height="750" style="--fp:20% 50%;--fpm:25% 50%" loading="lazy"><div class="cap"><b>Oil pumpjacks under the Venezuelan flag</b><a href="https://elsiglo.com.ve/venezuela-dice-campos-petroleros-siguen-operativos-pese-fin-licencia-de-chevron/" target="_blank" rel="noopener noreferrer">Source: El Siglo</a></div></div><div class="cnt"><span class="dots"></span><span class="c">01 / 06</span></div></div></div></div></section>
+
+  <!-- ===================== HISTORY ===================== -->
+  <section class="st3" id="history" aria-label="Our history"><div class="tr3" data-n="2" style="--n:2"><div class="txt"><div class="lc"><div class="lci"><h2>Our history</h2><p>The two most famous and consequential oil blowouts (<i>reventones</i>) in Venezuela’s history occurred in Zulia State in the early 1900s, shaping the country’s economic and social trajectory.</p><ul class="yrs"><li><i>1914</i> Zumaque I (MG-1), Mene Grande</li><li><i>1922</i> Barroso 2 (R4), Cabimas</li></ul></div></div><div class="sp" aria-hidden="true"></div><div class="steps"><div class="stp" data-c="2" style="--c:2"><div class="stp-in"><h2>Our history</h2><p>The two most famous and consequential oil blowouts (<i>reventones</i>) in Venezuela’s history occurred in Zulia State in the early 1900s, shaping the country’s economic and social trajectory.</p><ul class="yrs"><li><i>1914</i> Zumaque I (MG-1), Mene Grande</li><li><i>1922</i> Barroso 2 (R4), Cabimas</li></ul></div></div></div></div><div class="pic"><div class="sg3"><div class="lay on" data-i="0"><img alt="Black-and-white photograph of the Zumaque I well, with oil spouting from the top of a wooden derrick, at Mene Grande in 1914." src="zumaque-1.jpg.webp" width="472" height="718" style="--fp:50% 15%;--fpm:50% 15%"><div class="cap"><b>1914 · Zumaque I (MG-1), Mene Grande</b><a href="https://primeraedicioncol.com/un-31-de-julio-de-1914-revento-el-zumaque-i-en-mene-grande/" target="_blank" rel="noopener noreferrer">Source: Primera Edición</a></div></div><div class="lay" data-i="1"><img alt="Black-and-white photograph of a tall column of oil gushing into the sky from the Barroso 2 well at Cabimas in 1922." src="barroso-2.jpg" width="400" height="624" style="--fp:50% 30%;--fpm:50% 30%" loading="lazy"><div class="cap"><b>1922 · Barroso 2 (R4), Cabimas</b><a href="https://es.wikipedia.org/wiki/Archivo:Reventon_del_pozo_Barrosos_n%C2%BA2_1922.jpg" target="_blank" rel="noopener noreferrer">Source: Wikipedia</a></div></div><div class="cnt"><span class="dots"></span><span class="c">01 / 02</span></div></div></div></div></section>
+
+  <!-- ===================== THE CONSTITUTION ===================== -->
+  <section class="cq-sec" id="constitution"><div class="wrap cq-head"><h2>The Constitution</h2></div><div class="cq" id="cq"><div class="stk"><div class="wrap"><figure class="cqcard"><blockquote id="cqtext"><p>“Mineral and hydrocarbon deposits of any nature that exist within the territory of [Venezuela], beneath the territorial seabed, within the exclusive economic zone and on the continental shelf, are the <span class="k">property of the Republic, are of public domain, and therefore inalienable and not transferable.</span>”</p><p>“<span class="k">The territory shall never be assigned, transferred, leased or in any manner whatsoever conveyed, even temporarily or partially, to foreign States or other international law subjects.</span>”</p></blockquote><figcaption>– Constitution of the Bolivarian Republic of Venezuela, arts. 12 and 13 · <a href="https://constituteproject.org/constitution/Venezuela_2009?lang=en" target="_blank" rel="noopener noreferrer">Source: Constitute Project (English translation)</a></figcaption></figure></div></div></div></section>
+
  
   <!-- ===================== THE DATA ===================== -->
   <section class="wrap prose" id="data">
     <h2>The data and design</h2>
     <div class="col">
-      <p>I used Python (pandas, GeoPandas) through Colab to clean and merge datasets, as well as Altair, Vega-Lite and Visual Studio Code to create all visualizations. The workbooks and .json files can be accessed in the repository.</p>
+      <p>I used Python (pandas, NumPy, GeoPandas, Shapely, Rasterio, SciPy) through Colab to clean and merge datasets, as well as Altair, Vega-Lite and Visual Studio Code to create all visualizations. The workbooks and .json files can be accessed in the repository.</p>
       <p>The design of the website is inspired by the Venezuelan flag and the kinetic and optical art of Carlos Cruz-Diez, both representing an extension of our identity.</p>
       <details class="how">
         <summary>How all the data was managed</summary>
         <div class="body">
-          <p>The data used includes geospatial datasets and oil industry data obtained from Geoportal Provita, GEM, OPEC, EIA, IEA, Global Solar Atlas, Global Wind Atlas and NASA. The data is supplemented and cross-checked by public sources and satellite data.</p>
+          <p>The data was obtained through Geoportal Provita, Natural Earth, GEM, Transparencia Venezuela, OPEC, EIA, IEA, Global Solar Atlas, Global Wind Atlas, NASA and Professor Carlos González’s public ESRI repository. All supplemented and cross-checked by public sources and satellite data.</p>
           <ul>
           </ul>
         </div>
@@ -107,42 +81,34 @@
   <!-- ===================== THE RESOURCE ===================== -->
   <div class="wrap part-head" id="resource">
     <span class="tab" aria-hidden="true" style="--accent: var(--yellow)"></span>
-    <h2>The resource</h2>
+    <h2>The resources</h2>
   </div>
  
   <article class="wrap viz" id="v1">
-    <!-- Replace the title with your finding, in one sentence. -->
-    <h3 class="title">Oil production over time</h3>
-    <p class="lede">The chart below highlights data on historical oil production from 1960 to 2025, along with historical context to track the boom, bust and its partial recovery. The data shows Venezuela’s dramatic decline in global standing, as the share of world crude output fell from 13.6% to a mere 1.6%.</p>
+    <h3 class="title">Map</h3>
+    <p class="lede">This interactive map tracks blocks and fields by basin and operators. 
+      Although no official figure has been reported, it is estimated that we have approximately 303 oil and gas blocks, and between 360 and 430 oil fields distributed across its basins.
+      Field size can be viewed by <span class="tip" tabindex="0" aria-describedby="tip-oip">oil in place<span class="tip-box" role="tooltip" id="tip-oip"><!-- EDIT THE DEFINITION HERE -->The total estimated volume of crude physically trapped underground.</span></span> and <span class="tip" tabindex="0" aria-describedby="tip-rec">remaining recoverable<span class="tip-box" role="tooltip" id="tip-rec"><!-- EDIT THE DEFINITION HERE -->The fraction that can actually be brought to the surface using current technology.</span></span>.</p>
     <div class="chart fill" id="Location1" data-label="Chart 1 goes here" style="--min-width: 640px"></div>
-    <p class="source">Source: OPEC Annual Statistical Bulletin 2026, Table 3.5; share = Venezuela / world crude output. Event notes compiled from general historical sources.</p>
+    <p class="source">Source: Blocks: Ministry of Energy and Petroleum via <a href=" https://geoportal.provita.org.ve/en/">Provita</a>; and 2018 blocks layer by <a href="https://services8.arcgis.com/2jmdYNQsteiDSgjD/arcgis/rest/services/Bloques_FPO/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson">Prof. Carlos González</a>. Fields and reserves: <a href="https://globalenergymonitor.org/projects/global-oil-gas-extraction-tracker/">Global Energy Monitor, Global Oil and Gas Extraction Tracker</a>, March 2026 (CC BY 4.0). Concessions: <a href="https://transparenciave.org/mapapetrolero/">Transparencia Venezuela</a>. International boundaries: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain).</p>
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>The data is extracted from OPEC’s Annual Statistical Bulletin 2026. The share is calculated using Venezuela’s production divided by the world total for the same year, times 100, rounded to two decimals. Each year carries a historical note and are classified into four periods, coming from my own research and general background knowledge of Venezuelan history.</p>
+        <p>The state boundaries come from Provita. Oil blocks and field data was merged using Provita, Transparencia Venezuela, GEM and Prof. Carlos González datasets. All names were translated from Spanish into English, preserving all special characters. 
+           The following blocks were placed manually to correct the location due to overlapping state boundaries: Mene Grande, Catatumbo and La Ceiba in Zulia, and Moruy blocks I and IV as offshore.</p>
+        <p>I grouped blocks and fields based on its location in the basin and sub-area, and then matched the operators with the countries manually. 
+            The blocks that have no polygon are shown as squares or approximate rectangles. 
+            34 fields had no coordinates (latitude and longitude), so these were added manually, based on satellite data. 
+            Each field was matched to a block: first by lying inside it, then by the operator’s name, then by the nearest block.</p>
+      </div>
     </details>
     <!-- Note to self: To add a dropdown to another section, copy the <details> block above. -->
   </article>
  
   <article class="wrap viz" id="v2">
-    <h3 class="title">The geography of oil</h3>
-    <p class="lede">The interactive map below tracks Venezuela’s oil blocks and fields by region. Field size can be viewed by oil in place (OPI) (the total estimated volume of crude physically trapped underground) and remaining recoverable (the fraction that can actually be brought to the surface using current technology).  The data reveals that Zulia state holds the largest OIP volume at 266,563 million barrels (bbl) across 35 blocks and 25 fields, with 10,587 million bbl recoverable.</p>
+    <h3 class="title">Reserves</h3>
+    <p class="lede">The chart illustrates that, since 2010, Venezuela has held the world’s largest proven oil reserves, following exploration of the Orinoco Oil Belt. A 2009 report by the <a href="https://pubs.usgs.gov/publication/fs20093028" target="_blank" rel="noopener noreferrer">U.S. Geological Survey (USGS)</a> estimates that the Orinoco Oil Belt alone contains between 380-652 billion barrels of recoverable oil.</p>
     <div class="chart" id="Location2" data-label="Chart 2 goes here"></div>
-    <p class="source">Blocks: Ministry of Energy and Petroleum via ECOSIG/Provita (records updated 2009 to 2018). Fields and reserves: Global Energy Monitor (GEM), Global Oil and Gas Extraction Tracker, March 2026 (reserve figures mostly from 2021). Some field locations added by the author.</p>
-    <details class="how">
-      <summary>Notes for replication</summary>
-      <div class="body">
-        <p>The state boundaries and oil blocks come from Provita. All names were translated from Spanish into English, preserving all special characters. The following blocks were placed manually to correct the location due to overlapping state boundaries: Mene Grande and Catatumbo in Zulia, La Ceiba in Trujillo, and Moruy blocks I and IV as offshore.</p>
-        <p>34 fields had no coordinates (latitude and longitude), so these were added manually, based on satellite data. Each field was matched to a block: first by lying inside it, then by the operator’s name, then by the nearest block.</p>
-        <p>Blocks and fields were grouped into regions to make the map easier to read for an international audience.</p>
-      </div>
-    </details>
-  </article>
- 
-  <article class="wrap viz" id="v2">
-    <h3 class="title">Our reserves</h3>
-    <p class="lede">The chart illustrates the volume of proven oil reserves (in billions of bbl) for the top ten nations from 1960 to 2025. The data highlights Venezuela’s ascent from being a minor participant to the world leader, following the exploration of the Orinoco Oil Belt in 2010. Although OPEC’s reliance on self-reported data from member nations is frequently contested, a 2009 <a href="https://pubs.usgs.gov/publication/fs20093028" target="_blank" rel="noopener noreferrer">U.S. Geological Survey (USGS)</a> fact sheet validates the claim, and estimates that the Orinoco Belt alone contains between 380 and 652 billion bbl of ultimately recoverable oil.</p>
-    <div class="chart" id="Location3" data-label="Chart 3 goes here"></div>
     <p class="source">Sources: OPEC Annual Statistical Bulletin 2026, Table 3.1; share = country / world total. Figures as at year-end. OPEC’s figure for Canada excludes oil sands; the Eurasian republics are listed separately only from 1996.</p>
   </article>
  
@@ -152,14 +118,33 @@
     <h2>The system</h2>
   </div>
  
-  <article class="wrap viz" id="v3">
+    <article class="wrap viz" id="v3">
+    <h3 class="title">Production over time</h3>
+    <p class="lede">The chart tracks oil production from 1960-2025, along with historical context. Venezuela’s share of world crude output fell from 13.6% to 1.6%.</p>
+    <div class="chart" id="Location3" data-label="Chart 3 goes here"></div>
+    <p class="source">Sources: OPEC Annual Statistical Bulletin 2026, Table 3.5; share = Venezuela / world crude output. Event notes compiled from general historical sources.</p>
+    <details class="how">
+      <summary>Notes for replication</summary>
+      <div class="body">
+        <p>The data is extracted from OPEC’s Annual Statistical Bulletin 2026. The share is calculated using Venezuela’s production divided by the world total for the same year, times 100, rounded to two decimals. Each year carries a historical note and are classified into four periods, coming from my own research and general background knowledge of Venezuelan history.</p>
+      </div>
+    </details>
+  </article>
+
+  <article class="wrap viz" id="v4">
     <h3 class="title">The infrastructure network</h3>
     <p class="lede">The interactive map below tracks the refineries, upgraders and pipelines by region. The Paraguaná Refinery Complex is the largest in the Western Hemisphere and the second-largest in the world, with a nameplate capacity of 955,000 barrels per day (b/d). It encompasses the Amuay and Cardón refineries in Falcón state and the Bajo Grande refinery in Zulia state.</p>
     <div class="chart" id="Location4" data-label="Chart 4 goes here"></div>
-    <p class="source">Sources: GEM Global Oil and Gas Infrastructure Tracker (oil and NGL pipelines, June 2026; gas pipelines, November 2025; LNG terminals, September 2025). Refineries and upgraders: <a href="https://en.wikipedia.org/wiki/Paragua%C3%B1%C3%A1_refinery_complex" target="_blank" rel="noopener noreferrer">Wikipedia (Paraguaná refinery complex)</a>, <a href="https://www.overwatts.com/country/ve/refinery" target="_blank" rel="noopener noreferrer">OverWatts</a>, Reuters (<a href="https://www.reuters.com/business/energy/venezuelas-oil-exports-surpasses-700000-bpd-june-due-more-upgraded-crude-2023-07-06/" target="_blank" rel="noopener noreferrer">2023</a>; <a href="https://www.reuters.com/business/energy/venezuelas-refineries-boost-processing-35-capacity-sources-say-2026-02-19/" target="_blank" rel="noopener noreferrer">February 2026</a>, <a href="https://www.reuters.com/business/energy/venezuelas-smallest-refinery-restarts-catalytic-cracker-workers-say-2026-07-13/" target="_blank" rel="noopener noreferrer">El Palito</a> and <a href="https://www.reuters.com/business/energy/ugly-rusty-venezuelas-refineries-are-relics-that-will-be-hard-revive-2026-07-29/" target="_blank" rel="noopener noreferrer">refineries</a> in July 2026, <a href="https://www.reuters.com/business/energy/venezuelas-cardon-refinery-halted-amid-fire-sources-say-2026-10-06/" target="_blank" rel="noopener noreferrer">Cardón</a> in October 2026), <a href="https://lapatilla.com/2020/01/27/pdvsa-detiene-sus-dos-ultimas-refinerias-operativas/" target="_blank" rel="noopener noreferrer">La Patilla</a>, <a href="https://ursaspace.com/node/974" target="_blank" rel="noopener noreferrer">Ursa Space</a>; capacities are nameplate. Oil blocks: Ministry of Energy and Petroleum via ECOSIG/<a href="https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita</a> (records updated 2009 to 2018).</p>    <details class="how">
+    <p class="source">Sources: Refineries and upgraders: Global Energy Monitor, <a href="https://globalenergymonitor.org/projects/global-oil-infrastructure-tracker" target="_blank" rel="noopener noreferrer">Global Oil Infrastructure Tracker</a>, June 2026; <a href="https://globalenergymonitor.org/projects/global-gas-infrastructure-tracker" target="_blank" rel="noopener noreferrer">Global Gas Infrastructure Tracker</a> (CC BY 4.0); 
+      <a href="https://en.wikipedia.org/wiki/Paragua%C3%B1%C3%A1_refinery_complex" target="_blank" rel="noopener noreferrer">Wikipedia (Paraguaná refinery complex)</a>, <a href="https://www.overwatts.com/country/ve/refinery" target="_blank" rel="noopener noreferrer">OverWatts</a>, Reuters (<a href="https://www.reuters.com/business/energy/venezuelas-oil-exports-surpasses-700000-bpd-june-due-more-upgraded-crude-2023-07-06/" target="_blank" rel="noopener noreferrer">2023</a>; <a href="https://www.reuters.com/business/energy/venezuelas-refineries-boost-processing-35-capacity-sources-say-2026-02-19/" target="_blank" rel="noopener noreferrer">February 2026</a>, 
+      <a href="https://www.reuters.com/business/energy/venezuelas-smallest-refinery-restarts-catalytic-cracker-workers-say-2026-07-13/" target="_blank" rel="noopener noreferrer">El Palito</a> and <a href="https://www.reuters.com/business/energy/ugly-rusty-venezuelas-refineries-are-relics-that-will-be-hard-revive-2026-07-29/" target="_blank" rel="noopener noreferrer">refineries</a> in July 2026, <a href="https://www.reuters.com/business/energy/venezuelas-cardon-refinery-halted-amid-fire-sources-say-2026-10-06/" target="_blank" rel="noopener noreferrer">Cardón</a> in October 2026), <a href="https://lapatilla.com/2020/01/27/pdvsa-detiene-sus-dos-ultimas-refinerias-operativas/" target="_blank" rel="noopener noreferrer">La Patilla</a>, 
+      <a href="https://ursaspace.com/node/974" target="_blank" rel="noopener noreferrer">Ursa Space</a>; capacities are nameplate. 
+      International boundaries: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (public domain). 
+      Blocks: Ministry of Energy and Petroleum via <a href=" https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita.</a></p> 
+    <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>Each item was placed in a region based on its coordinates, following the same rules as visualization #2. The GEM trackers were filtered to all those running in Venezuela (i.e., excluding two gas pipelines running across borders, Trans-Caribbean and Dragon, and Venezuela-Colombia which was cancelled). All routes were simplified to about 200 meters.</p>
+        <p>Each item was placed in a region based on its coordinates, following the same rules as visualization #1. The GEM trackers were filtered to all those running in Venezuela (i.e., excluding two gas pipelines running across borders, Trans-Caribbean and Dragon, and Venezuela-Colombia which was cancelled). All routes were simplified to about 200 meters.</p>
         <p>The location of the refineries and upgraders were double-checked with public sources. All installed capacities are estimated, nameplate, not what they process. To improve the visualization, Amuay and Cardón are shown when zooming to Falcón and Paraguaná, given both are part of the Paraguaná Refinery Complex. The four upgraders at José in Anzoátegui share one location, so they are one dot on the map.</p>
       </div>
     </details>
@@ -172,9 +157,9 @@
     <h2>The constraint</h2>
   </div>
  
-  <article class="wrap viz" id="v4">
+  <article class="wrap viz" id="v5">
     <h3 class="title">The refining gap</h3>
-    <p class="lede">The chart illustrates the historical gap between Venezuela’s oil refining capacity and its actual throughput (the volume of crude oil processed). The data reveals that this deficit has widened significantly over decades, coming closest to closing only in 1991. This disparity is attributed to constrains fueled by five key issues: underinvestment, neglected maintenance, widespread equipment damage, frequent power disruptions, and critical material shortages.</p>
+    <p class="lede">The graph illustrates the gap between refining capacity and the volume of crude oil processed. According to <a href="https://correodelcaroni.com/laboral-economia/desgaste-acumulado-de-refinerias-en-venezuela-dificulta-produccion-de-crudo-y-sus-derivados/" target="_blank" rel="noopener noreferrer">reports</a>, the gap results from decades of disinvestment and cumulative neglect in maintenance, a technical mismatch regarding extra-heavy crude, the loss of specialized talent, and the fragility of the energy sector.</p>
     <div class="chart" id="Location5" data-label="Chart 5 goes here"></div>
     <p class="source">Sources: Energy Institute (2026), <a href="https://www.energyinst.org/statistical-review/home" target="_blank" rel="noopener noreferrer">Statistical Review of World Energy 2026</a>, Energy Institute, London (refining capacity and refinery throughput, Venezuela, 1980 to 2025).</p>
     <details class="how">
@@ -185,14 +170,13 @@
     </details>
   </article>
 
-  <article class="wrap viz" id="v7">
+  <article class="wrap viz" id="v6">
     <h3 class="title">The electricity constraint</h3>
-    <p class="lede">The chart below illustrates the fragility of Venezuela’s energy sector, exposing a severe historical gap between capacity and actual electricity generation. 
-      As most of the power comes from the Guri hydropower plant, the entire grid remains highly vulnerable, leading to frequent nationwide blackouts. Despite its vast natural resources, Zulia state is one of the most affected. 
-      Reports from 2026 indicate that <a href="https://primicia.com.ve/nacion/encendido-navidad-maracaibo-bella-vista-apagones/" target="_blank" rel="noopener noreferrer">daily blackouts of up to eight hours and constant power fluctuations</a>, which <a href="https://eldiario.com/2026/09/05/crisis-electrica-venezuela-2/" target="_blank" rel="noopener noreferrer">affects 99% of its population</a>.</p>
+    <p class="lede">To exemplify one of the constraints faced by the industry, I obtained data on energy capacity and actual generation through the U.S. Energy Information Agency (EIA) and the El Regional del Zulia newspaper. 
+        The chart shows <a href="https://www.americasquarterly.org/article/venezuelas-overwhelming-electricity-crisis/" target="_blank" rel="noopener noreferrer">the fragility of the sector</a>, as Venezuela is operating at about 26% of its energy capacity, relying heavily on the Guri hydroelectric dam and an aging power grid.</p>
     <p>This mismatch is critical, as industrial operations recover, and oil production is expected to expand. The main issue is that operations may demand more than what the current grid can sustain, triggering more shortages.</p>
     <div class="chart" id="Location6" data-label="Chart 6 goes here"></div>
-    <p class="source">Installed capacity and power generated, 1980–2024: U.S. Energy Information Administration (EIA), <a href="https://www.eia.gov/international/data/" target="_blank" rel="noopener noreferrer">International Energy Statistics, Venezuela, electricity</a> (net installed capacity and net generation: total, fossil fuels and hydroelectricity). Cross-check of generation: Energy Institute, <a href="https://www.energyinst.org/statistical-review/home" target="_blank" rel="noopener noreferrer">Statistical Review of World Energy 2026</a>. Late 2026: Noris Hernández, <a href="https://diarioelregionaldelzulia.com/crisis-del-sistema-electrico-nacional-mantiene-al-pais-parado-sobre-una-bomba-de-tiempo/" target="_blank" rel="noopener noreferrer">“Crisis del Sistema Eléctrico Nacional mantiene al país parado sobre una bomba de tiempo”</a>, El Regional del Zulia, 15 November 2026. The late-2026 figures are a press estimate, not official data. On the reliability of Venezuela’s electricity statistics: <a href="https://www.chathamhouse.org/sites/default/files/2021-12/2021-12-17-reforming-venezuelas-electricity-sector-sabatini-et-al.pdf" target="_blank" rel="noopener noreferrer">Chatham House (2021)</a>.</p>
+    <p class="source">Sources: Installed capacity and power generated, 1980–2024: U.S. Energy Information Administration (EIA), <a href="https://www.eia.gov/international/data/country/VEN/electricity/electricity-capacity" target="_blank" rel="noopener noreferrer">International Energy Statistics, Venezuela, electricity</a> (net installed capacity and net generation: total, fossil fuels and hydroelectricity). Cross-check of generation: Energy Institute, <a href="https://www.energyinst.org/statistical-review/home" target="_blank" rel="noopener noreferrer">Statistical Review of World Energy 2026</a>. Late 2026: Noris Hernández, <a href="https://diarioelregionaldelzulia.com/crisis-del-sistema-electrico-nacional-mantiene-al-pais-parado-sobre-una-bomba-de-tiempo/" target="_blank" rel="noopener noreferrer">“Crisis del Sistema Eléctrico Nacional mantiene al país parado sobre una bomba de tiempo”</a>, El Regional del Zulia, 15 November 2026. The late-2026 figures are a press estimate, not official data. On the reliability of Venezuela’s electricity statistics: <a href="https://www.chathamhouse.org/sites/default/files/2021-12/2021-12-17-reforming-venezuelas-electricity-sector-sabatini-et-al.pdf" target="_blank" rel="noopener noreferrer">Chatham House (2021)</a>.</p>
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
@@ -208,16 +192,22 @@
     <p class="lede">To visualize how the electricity constraint impacted oil production, I tested whether nighttime light from space tracks refinery activity. Normally, we would expect that brighter lights would mean higher industrial activity, but by looking at the output, in Venezuela I found the opposite: between 2012 and 2025, light tripled while crude processing fell 70% (a -0.90 correlation). Actually, in the years where more crude was processed, there was less light.</p>
     <p>To find out why, I split the light around each refinery into three zones: the plant, its gas flares, and the surrounding area, to build an interactive map to explore the zones by year and consider the activity.</p>
     <div class="chart" id="Location7" data-label="Chart 7 goes here"></div>
-    <p class="source">Night-time light: <a href="https://blackmarble.gsfc.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Black Marble</a>, product VNP46A4 (annual composite), from the VIIRS instrument on the Suomi NPP satellite, obtained from NASA’s LAADS DAAC. Reference: <a href="https://doi.org/10.1016/j.rse.2018.03.017" target="_blank" rel="noopener noreferrer">Román et al. (2018)</a>. Refinery throughput: Energy Institute, <a href="https://www.energyinst.org/statistical-review/home" target="_blank" rel="noopener noreferrer">Statistical Review of World Energy 2026</a> (includes data from ICIS and S&amp;P Global Energy). Locations of the refineries and upgraders (approximate): Wikipedia, the ends of Global Energy Monitor pipelines, and Mapcarta. Blackouts named under the year: <a href="https://www.pbs.org/newshour/world/most-of-venezuela-suffers-power-outage" target="_blank" rel="noopener noreferrer">March 2019</a> and <a href="https://www.pbs.org/newshour/world/venezuelan-government-blames-sabotage-as-capital-city-faces-major-power-outage" target="_blank" rel="noopener noreferrer">30 August 2024</a> (Associated Press, via PBS NewsHour). Country outline: boundary file supplied with the Global Solar Atlas download (World Bank Group). State boundaries and the Guayana Esequiba: Instituto Geográfico de Venezuela Simón Bolívar (IGVSB), via <a href="https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita’s geoportal</a>. The light was grouped into three zones around each plant and shown as a percentage of each place’s own usual level.</p>
+    <p class="source">Sources: Night-time light: <a href="https://blackmarble.gsfc.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Black Marble</a>, product VNP46A4 (annual composite), from the VIIRS instrument on the Suomi NPP satellite, obtained from NASA’s LAADS DAAC. Reference: <a href="https://doi.org/10.1016/j.rse.2018.03.017" target="_blank" rel="noopener noreferrer">Román et al. (2018)</a>. Refinery throughput: Energy Institute, <a href="https://www.energyinst.org/statistical-review/home" target="_blank" rel="noopener noreferrer">Statistical Review of World Energy 2026</a> (includes data from ICIS and S&amp;P Global Energy). Locations of the refineries and upgraders (approximate): Wikipedia, the ends of Global Energy Monitor pipelines, and Mapcarta. Blackouts named under the year: <a href="https://www.pbs.org/newshour/world/most-of-venezuela-suffers-power-outage" target="_blank" rel="noopener noreferrer">March 2019</a> and <a href="https://www.pbs.org/newshour/world/venezuelan-government-blames-sabotage-as-capital-city-faces-major-power-outage" target="_blank" rel="noopener noreferrer">30 August 2024</a> (Associated Press, via PBS NewsHour). Country outline: boundary file supplied with the Global Solar Atlas download (World Bank Group). State boundaries and the Guayana Esequiba: Instituto Geográfico de Venezuela Simón Bolívar (IGVSB), via <a href="https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita’s geoportal</a>. The light was grouped into three zones around each plant and shown as a percentage of each place’s own usual level. International boundaries: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (public domain).</p>
+    <details class="how">
+      <summary>Key finding</summary>
+      <div class="body">
+        <p>Normally, we would expect that higher luminosity would mean greater industrial activity. Yet, in Venezuela, I found the opposite: between 2012-2025, light tripled while crude processing fell 70% (a -0.90 correlation). This means that in the years where more crude was processed, there was less light.</p>
+        <p>This points to the "<a href="https://oilandenergystream.com/noticias/3796" target="_blank" rel="noopener noreferrer">kilowatt dilemma</a>," as Venezuela faces a stark paradox: the revival of the oil sector clashes with the harsh reality of an increasingly scarce supply of electricity.</p>
+        <div class="chart" id="Location8" data-label="Chart 8 goes here"></div>
+      </div>
+    </details>
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>The base map comes from Provita. The satellite data comes from NASA Black Marble, which processes night-time images of the VIIRS instrument on the Suomi NPP satellite. The dataset used is VNP46A4, which provides the image correction for clouds, moonlight and the atmosphere and combines the nights of a year into one annual picture. The data was downloaded with NASA Earthdata access and the open-source package blackmarblepy, for the layer of the annual product that the package returns by default.</p>
-        <p>The map shows the main refineries as mapped by GEM and the throughput from the Energy Institute, following visualization #4 and #5 respectively. To differentiate between plant light, gas flaring (single brightest pixel) and the surrounding area (ring from 5 to 10 km, averaged per pixel, not counting the plant), the data was divided into three zones. Around each place, the plant is a disc of 1.5 km. A pixel counts if its center falls inside the shape. Gaps, clouds and fill values are left out.</p>
-        <p>Each zone is shown as a percentage of that area’s usual bright level: 100% is the 95th percentile of its own yearly values, and the number never goes above 100. A place is compared with itself, not with other places. Lit means 60% or more, dim 30 to 60%, and dark under 30%; flaring is “strong”, “some” or “little” on the same thresholds.</p>
-        <p>The satellite picture is the light of the selected view for the selected year, on a logarithmic scale so that towns and flares both show. The whole-country view has about 1.3 km per pixel and the closer view of the refinery coast about 0.7 km. All years can be compared, as all have the same scale.</p>
-        <p>Bajo Grande is inside Maracaibo, and Puerto La Cruz and San Roque are next to towns. For this reason, consider that their light includes the towns’ light. Additionally, a blackout of days or weeks barely changes it when using annual picture averages; to improve this map, month-by-month data would be needed.</p>
-        <p>For the periods, the average is the mean of the yearly percentages in the period; the swing is their standard deviation, in percentage points, so it measures how much one year differs from another.</p>
+        <p>El conjunto de datos VNP46A4 se obtuvo a través de NASA Earthdata y el paquete de código abierto blackmarblepy. Los datos se promedian por píxel para todos los años, considerando si el centro de cada píxel cae dentro de las áreas delimitadas: la iluminación de la planta (en un radio de aproximadamente 1,5 km de la refinería), la quema de gas (antorchas) y el entorno circundante (de 5 a 10 km). Cada zona se representa como un porcentaje de su nivel habitual de luminosidad: «iluminada» (60 % o más), «tenuemente iluminada» (30–60 %) y «oscura» (menos del 30 %). Para cada periodo, el valor promedio corresponde a la media de los porcentajes anuales registrados en dicho lapso; la variación se expresa mediante la desviación estándar —en puntos porcentuales—, lo que permite medir cuánto difiere un año de otro.</p>
+        <p>Se utilizó SciPy para procesar los archivos ráster de iluminación nocturna y añadir un efecto de resplandor; Pillow para generar la imagen anual de iluminación nocturna; Rasterio para calcular la suma de la luz dentro de la refinería (delimitada por un círculo); y Affine para asignar los píxeles a sus coordenadas geográficas.</p>
+        <p>El mapa base proviene de Provita, mientras que la información sobre las refinerías y su capacidad de procesamiento procede de GEM y del Energy Institute, respectivamente.</p>
+        <p>Nota: Las instalaciones de Bajo Grande se encuentran dentro de Maracaibo, y las de Puerto La Cruz y San Roque están situadas en zonas residenciales; por tanto, debe tenerse en cuenta que la iluminación registrada en la planta incluye también la luz proveniente de la ciudad o localidades cercanas. Además, los apagones que duran días o semanas apenas alteran los resultados al utilizar promedios anuales; para perfeccionar este mapa, sería necesario contar con datos desglosados ​​mes a mes.</p>
       </div>
     </details>
   </article>
@@ -227,54 +217,20 @@
     <span class="tab" aria-hidden="true" style="--accent: var(--yellow)"></span>
     <h2>The proposal</h2>
     <div class="col">
-      <p>Venezuela possesses vast, untapped renewable energy potential. 
-        Spanning the states of Zulia, Falcón, Lara, Guárico, Anzoátegui, Sucre, and Nueva Esparta, 
-        offer a localized mix of wind and solar resource bands to diversify the national grid and support oil production. 
-        While this mapping does not determine final feasibility or where plants can be built, 
-        it serves as a visual catalyst to spark discussions on infrastructure modernization.</p>
+      <p>The interactive map acts as a visual catalyst to spark discussions regarding the modernization and diversification of the national power grid. The data shows that both solar and wind resources are globally competitive.</p>
+        <p><strong>Solar power</strong>: displays the long-term daily average of electricity (per kilowatt) that a photovoltaic plant would generate.</p>
+        <p><strong>Wind power</strong>: presents the capacity factor for a generic turbine.</p>
     </div>
-
-    <!-- Making the two cards be side by side -->
-      <style>
-        .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.4rem, 4vw, 3rem); margin-top: clamp(1.6rem, 4vw, 2.6rem); }
-        .cards .section-card { min-width: 0; }
-        .cards .section-card h2 { margin-top: 0; }
-        @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
-      </style>
-      <div class="cards">
-        <div class="section-card solar">
-          <h2>Solar Power</h2>
-          <p>The map covers the long-term average of the electricity a photovoltaic plant would produce per kilowatt installed, per day. The data reveals that Venezuela’s solar resource is globally competitive, categorized by three main tiers:</p>
-          <ul>
-            <li><strong>Elite efficiency (2.9% of territory):</strong> Premium, high yield zones.</li>
-            <li><strong>Immediate expansion (18.6% of territory):</strong> Centered in Zulia, Falcón and Guárico; ideal for powering states greatly affected by blackouts.</li>
-            <li><strong>Widespread baseline (38.4% of territory):</strong> Proves viable solar infrastructure can be deployed across more than half of the country.</li>
-          </ul>
-        </div>
-        <div class="section-card wind">
-          <h2>Wind Power</h2>
-          <p>The map covers the capacity factor for a generic turbine, meaning the share of its maximum output delivered on average over the year. The data reveals that the strongest wind resource is concentrated in a few places, mostly on the Falcón coast, with a wider moderate resource inland:</p>
-          <ul>
-            <li><strong>Elite wind zones (1.6% of territory):</strong> World-class resource located primarily on the coasts of Falcón.</li>
-            <li><strong>High-efficiency zones (1.7% of territory):</strong> Prime secondary locations for large-scale power grid injection.</li>
-            <li><strong>Moderate wind zones (5.6% of territory):</strong> A wider, inland resource, mostly across Anzoátegui, Bolívar and Guárico; larger than the two top classes combined.</li>
-          </ul>
-        </div>
-      </div>
-
   </section>
  
-  <article class="wrap viz" id="v7">
-    <div class="chart" id="Location8" data-label="Chart 8 goes here"></div>
+  <article class="wrap viz" id="v9">
+    <div class="chart" id="Location9" data-label="Chart 9 goes here"></div>
     <p class="source">Photovoltaic power output, long-term daily average for a fixed-tilt utility-scale plant: <a href="https://globalsolaratlas.info/global-pv-potential-study" target="_blank" rel="noopener noreferrer">Global Solar Atlas, Global PV Power Potential by Country study</a> (World Bank Group, ESMAP, Solargis; PV power potential data © 2026 Solargis; <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>). Wind capacity factor, IEC class 3: data obtained from the Global Wind Atlas version 4.0, a free, web-based application developed, owned and operated by the Technical University of Denmark (DTU). The Global Wind Atlas version 4.0 is released in partnership with the World Bank Group, utilizing data provided by Vortex, using funding provided by the Energy Sector Management Assistance Program (ESMAP). For additional information: <a href="https://globalwindatlas.info" target="_blank" rel="noopener noreferrer">globalwindatlas.info</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>). Main reference: <a href="https://doi.org/10.1175/BAMS-D-21-0075.1" target="_blank" rel="noopener noreferrer">Davis et al. (2023)</a>. Both layers were averaged to coarser cells and grouped into classes for this map. State boundaries and the Guayana Esequiba: Instituto Geográfico de Venezuela Simón Bolívar (IGVSB), via <a href="https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita’s geoportal</a>. The locations of the reference cities are approximate.</p>
       <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>The country outline, which cuts both layers and defines the land, is the boundary file supplied with the Global Solar and Wind Atlas download (World Bank Group). 
-          I used the state lines from Provita to add Guayana Esequiba to the base map. The region is shown in gray in both layers and is not counted in the shares. Although the wind data does not cover Guayana, but the solar data does, I decided to leave it out so that the two layers covered the same territory.</p>
+        <p>I used Rasterio to read the Global Solar and Global Wind Atlas GeoTIFF files, cut the layers to Venezuela’s map outline at about 909,000 km² and group them into classes (in steps of 0.2 kWh per kWp per day for solar and 10 percentage points for wind). Affine helped to map the pixels to the coordinates. The Provita state boundary file was used to add Guayana Esequiba.</p>
         <p>The solar data (photovoltaic output layer at 30 arc-seconds, about 1 km) comes from the Global Solar Atlas (World Bank Group, ESMAP and Solargis). The wind layer (turbine class IEC 3, at about 250 m) comes from the Global Wind Atlas. IEC 3 was chosen because it gives the highest capacity factor on 99.9% of the territory.</p>
-        <p>Both layers were cut to fit Venezuela’s map outline at about 909,000 km². Cells were averaged in blocks (about 3.7 km for solar and 3.3 km for wind) and kept if at least a quarter of it is land. Averages were grouped into six classes (in steps of 0.2 kWh per kWp per day for solar and 10 percentage points for wind). The class boundaries were drawn as slightly simplified polygons and specks smaller than six blocks were dropped. The lowest class of each layer is the color of the land itself.</p>
-        <p>The shares of the territory comes from the original, full-resolution layers.</p>
       </div>
     </details>
 
@@ -290,11 +246,22 @@
   </article>
 
 </main>
- 
-<!-- the closing ribbon: all the colors of the project, side by side -->
+
+ <!-- ===================== CONCLUSION ===================== -->
+<section class="wrap prose" id="data">
+    <h2>Conclusion</h2>
+    <div class="col">
+      <p>Gathering data for projects related to Venezuela is always a challenge, given the scarcity of official information. Nevertheless, it was possible to draw upon sources from international organizations, NGOs, satellite and geospatial data, recent news, and historical records to achieve the primary objective: <strong>to recognize our roots so that we may look toward the future with hope, daring to dream</strong>.</p>
+      <p>One limitation is that not all constraints affecting the oil industry can be visualized. Regarding the electric constraint, it was possible to use proxies and estimates to illustrate the decline in generation. Thus, allowing to inform of a latent risk, that may impact both the Venezuelan population’s quality of life and the prospects for economic recovery, as oil production cannot be increased sustainably without electrical generation capacity. Policies should be aimed at targeting both sectors in tandem.</p>
+      <p>Therefore, as more information becomes public, future analyses should incorporate official data and other factors to expand this research. For instance, the current status of refineries and their processing capacity.</p>
+      <p>The project aggregates available data to create a visualization website to revisit our history and heritage, and to map future opportunities for growth and prosperity. Being a replicable framework that can be used to continue expanding as new the oil industry advances in its reactivation process; serve as a foundation to map other areas relevant for policy, such as mining, biodiversity and protected areas.</p>
+    </div>
+  </section>
+
+  <!-- the closing ribbon: all the colors of the project, side by side -->
 <div class="wrap"><div class="ribbon" aria-hidden="true"><span class="stars" aria-hidden="true"></span></div></div>
 <footer class="wrap">
-  <span>© 2026 Donnatella Bove Parra · PP434, MPA, LSE</span>
+  <span>© 2026 Donnatella Bove Parra</span>
   <span>
     <a href="https://www.linkedin.com/in/donnatella-bove-parra/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     &nbsp;·&nbsp;
@@ -302,17 +269,19 @@
   </span>
 </footer>
  
- 
 <!-- ===================== CHARTS: LOCATIONS AND vegaEmbed LINES ===================== -->
 <script>
-  let figure_1_spec = "oil-production.json";              // 1. Oil production over time
-  let figure_2_spec = "oil-geography.json";               // 2. The geography of oil
-  let figure_3_spec = "oil-reserves.json";                // 3. Our reserves
-  let figure_4_spec = "oil-infrastructure.json";          // 4. The infrastructure network
-  let figure_5_spec = "oil-capacity.json";                // 5. Refining capacity and throughput
-  let figure_6_spec = "vzla-electricity-capacity.json";   // 6. The electricity constraint
-  let figure_7_spec = "vzla-refinery-lights.json";        // 7. Satellite lights
-  let figure_8_spec = "vzla-potential.json";              // 8. The policy proposal
+  // Put the file name of each chart here as they are finished.
+  // A chart with an empty name keeps its dashed frame.
+  let figure_1_spec = "project/venezuela-oil-map.json";                                        // 1. Geography and concessions
+  let figure_2_spec = "project/oil-reserves.json";                                                     // 2. Reserves
+  let figure_3_spec = "project/oil-production.json";                                                   // 3. Oil production over time
+  let figure_4_spec = "project/venezuela-oil-infrastructure-map.json";                         // 4. Infrastructure network
+  let figure_5_spec = "project/oil-capacity.json";                                                     // 5. Refining capacity and throughput
+  let figure_6_spec = "project/vzla-electricity-capacity.json";                                        // 6. The electricity constraint
+  let figure_7_spec = "project/venezuela-refinery-lights-map.json";                            // 7. Satellite lights
+  let figure_8_spec = "project/lights-vs-throughput.json";                                     // 7.1 Correlation
+  let figure_9_spec = "project/venezuela-potential-map.json";                                  // 8. The policy proposal
 
   embedChart('#Location1', figure_1_spec);
   embedChart('#Location2', figure_2_spec);
@@ -322,6 +291,7 @@
   embedChart('#Location6', figure_6_spec);
   embedChart('#Location7', figure_7_spec);
   embedChart('#Location8', figure_8_spec);
+  embedChart('#Location9', figure_9_spec);
   
  
   // ---------------------------------------------------------------------------------------
@@ -378,6 +348,114 @@
     var root = document.documentElement, px = 0, frame = 0;
     function paint() { frame = 0; root.style.setProperty('--shift', (px * 70).toFixed(1) + 'px'); }
     addEventListener('pointermove', function (e) { px = (e.clientX / innerWidth - 0.5) * 2; if (!frame) frame = requestAnimationFrame(paint); }, { passive: true });
+  })();
+
+
+  // ---------------------------------------------------------------------------------------
+  // The opening: the text stays while the pictures change; on phones the square stays and the text scrolls;
+  // the Constitution lights up word by word.
+  // ---------------------------------------------------------------------------------------
+  (function(){
+  var mq = matchMedia('(max-width:620px) and (orientation:portrait)');
+  var trs = Array.prototype.slice.call(document.querySelectorAll('.tr3')).map(function(el){
+    var n = +el.getAttribute('data-n'), dots = el.querySelector('.dots');
+    for (var i=0;i<n;i++) dots.appendChild(document.createElement('b'));
+    return {el:el, pic:el.querySelector('.pic'), sg:el.querySelector('.sg3'), steps:[], blocks:Array.prototype.slice.call(el.querySelectorAll('.stp')), n:n, cur:-1,
+            lays:Array.prototype.slice.call(el.querySelectorAll('.lay')), dots:dots, c:el.querySelector('.c')};
+  });
+  function set(tr,i){
+    if (tr.cur === i) return; tr.cur = i;
+    tr.lays.forEach(function(l,k){ l.classList.toggle('on', k===i); });
+    Array.prototype.forEach.call(tr.dots.children, function(d,k){ d.classList.toggle('on', k===i); });
+    tr.c.textContent = ('0'+(i+1)).slice(-2)+' / '+('0'+tr.n).slice(-2);
+    tr.steps.forEach(function(st,k){ st.classList.toggle('on', k===i); });
+    Array.prototype.forEach.call(tr.el.querySelectorAll('.yrs li'), function(li,k){ li.classList.toggle('on', k===i); });
+  }
+  var tick = 0;
+  function paint(){
+    tick = 0;
+    trs.forEach(function(tr){
+      var idx = 0;
+      if (mq.matches && tr.blocks.length) {
+        // phone: the square stays; each whole paragraph stays under it while its pictures change
+        var top = parseFloat(getComputedStyle(tr.pic).top) || 0;
+        var ref = top + tr.pic.offsetHeight, off = 0, cur = 0, curOff = 0, curBlk = tr.blocks[0];
+        tr.blocks.forEach(function(b,k){
+          var c = +b.getAttribute('data-c') || 1;
+          if (b.getBoundingClientRect().top <= ref + 1 || k === 0) { cur = c; curOff = off; curBlk = b; }
+          off += c;
+        });
+        var br = curBlk.getBoundingClientRect(), inner = curBlk.firstElementChild.offsetHeight || 1;
+        var pp = Math.max(0, Math.min(0.9999, (ref - br.top) / Math.max(1, br.height - inner)));
+        idx = curOff + Math.min(cur - 1, Math.floor(pp * cur));
+      } else {
+        // larger screens: the text stays, the pictures follow the scroll
+        var topD = parseFloat(getComputedStyle(tr.sg).top) || 0;
+        var r = tr.el.getBoundingClientRect();
+        var pinned = Math.max(1, r.height - tr.sg.offsetHeight);
+        var p = Math.max(0, Math.min(0.9999, (topD - r.top) / pinned));
+        idx = Math.floor(p * tr.n);
+      }
+      set(tr, Math.min(tr.n-1, idx));
+    });
+  }
+  function req(){ if (!tick) tick = requestAnimationFrame(paint); }
+  addEventListener('scroll', req, {passive:true}); addEventListener('resize', req); addEventListener('orientationchange', req);
+  paint();
+
+  /* interactive constitution: words light up as you scroll */
+  var cq = document.getElementById('cq'), cqt = document.getElementById('cqtext'), cw = [];
+  (function(){
+    if (!cq || !cqt) return;
+    function walk(node,key){
+      Array.prototype.slice.call(node.childNodes).forEach(function(c){
+        if (c.nodeType===3){
+          var f=document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function(tok){
+            if(!tok) return;
+            if(/^\s+$/.test(tok)){ f.appendChild(document.createTextNode(tok)); return; }
+            var sp=document.createElement('span'); sp.className='w'+(key?' k':''); sp.textContent=tok; f.appendChild(sp); cw.push(sp);
+          });
+          c.parentNode.replaceChild(f,c);
+        } else if (c.nodeType===1){ walk(c, key || c.classList.contains('k')); }
+      });
+    }
+    walk(cqt,false);
+  })();
+  var reduceMo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var tick2 = 0;
+  function paintCq(){
+    tick2 = 0;
+    if (!cq || !cw.length) return;
+    if (reduceMo){ cw.forEach(function(w){ w.classList.add('on'); }); return; }
+    var stk = cq.querySelector('.stk');
+    var top = parseFloat(getComputedStyle(stk).top) || 0;
+    var r = cq.getBoundingClientRect();
+    var pinned = Math.max(1, r.height - stk.offsetHeight);
+    var p = Math.max(0, Math.min(1, (top - r.top) / pinned));
+    var n = Math.round(Math.min(1, p * 1.12) * cw.length);
+    cw.forEach(function(w,i){ w.classList.toggle('on', i < n); });
+  }
+  function reqCq(){ if (!tick2) tick2 = requestAnimationFrame(paintCq); }
+  addEventListener('scroll', reqCq, {passive:true}); addEventListener('resize', reqCq);
+  paintCq();
+})();
+
+  // Definitions that appear on hover (or tap / keyboard focus). Edit the text inside the tip-box spans in the HTML.
+  (function(){
+    var tips = Array.prototype.slice.call(document.querySelectorAll('.tip'));
+    function place(tip){
+      var box = tip.querySelector('.tip-box'); if (!box) return;
+      box.style.transform = ''; box.style.removeProperty('--ax');
+      var r = box.getBoundingClientRect(), m = 10, dx = 0;
+      if (r.left < m) dx = m - r.left; else if (r.right > innerWidth - m) dx = (innerWidth - m) - r.right;
+      if (dx) { box.style.transform = 'translateX(calc(-50% + ' + dx + 'px))'; box.style.setProperty('--ax', 'calc(50% - ' + dx + 'px)'); }
+    }
+    tips.forEach(function(t){
+      t.addEventListener('mouseenter', function(){ place(t); });
+      t.addEventListener('focus', function(){ place(t); });
+      t.addEventListener('keydown', function(e){ if (e.key === 'Escape') t.blur(); });
+    });
   })();
 </script>
 
