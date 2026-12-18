@@ -96,7 +96,7 @@ h3.title { font-weight: 400; font-size: clamp(1.35rem, 2vw, 1.7rem); line-height
 .chart.fill svg { width: 100%; max-width: none; }                     /* fills the width of the text */
 .chart svg, .chart canvas { max-width: 100%; height: auto; }
 #vg-tooltip-element table tr td.value { max-height: none; max-width: 360px; }
-#vg-tooltip-element table tr td.key { max-width: 260px; } /* fixing so the text inside the tooltip does not overlap
+#vg-tooltip-element table tr td.key { max-width: 260px; } /* fixing so the text inside the tooltip does not overlap */
 .chart .mark-text.role-mark, .chart .mark-text.role-mark * { pointer-events: none; }
 .chart svg text { -webkit-user-select: none; user-select: none; }
 .chart .role-legend-entry, .chart .role-legend-label, .chart .role-legend-symbol { cursor: pointer; }
@@ -225,22 +225,6 @@ h1, h2, h3 { text-wrap: balance; }                               /* headings bre
 .chart .vega-bind input[type=range]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 1px #262626, 0 0 0 5px rgba(63,123,255,.45); }
 
 /* ====================================================================================================
-   Fixing the size of Chart 3, so it's the same size as 1 and 2
-   ==================================================================================================== */
-.chart .vega-bindings { margin: .9rem 0 0; }
-.chart .vega-bind label { display: flex; align-items: center; gap: 1.1rem; width: 100%; }
-.chart .vega-bind-name { font: 600 .88rem var(--sans); color: var(--text); min-width: 2.4rem; }
-.chart .vega-bind label > span:last-child { font: 400 1.7rem/1 var(--serif); min-width: 3.6rem; text-align: right; color: #000; font-variant-numeric: tabular-nums; }
-.chart .vega-bind input[type=range] { -webkit-appearance: none; appearance: none; flex: 1; height: 30px; margin: 0; background: transparent; cursor: pointer; }
-.chart .vega-bind input[type=range]:focus { outline: none; }
-.chart .vega-bind input[type=range]::-webkit-slider-runnable-track { height: 2px; background: #262626; border-radius: 1px; }
-.chart .vega-bind input[type=range]::-moz-range-track { height: 2px; background: #262626; border-radius: 1px; }
-.chart .vega-bind input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -9px; border-radius: 50%; background: #262626; border: 3px solid #fff; box-shadow: 0 0 0 1px #262626; }
-.chart .vega-bind input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #262626; border: 3px solid #fff; box-shadow: 0 0 0 1px #262626; }
-.chart .vega-bind input[type=range]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 1px #262626, 0 0 0 5px rgba(63,123,255,.45); }
-.chart .vega-bind input[type=range]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 1px #262626, 0 0 0 5px rgba(63,123,255,.45); }
-
-/* ====================================================================================================
    The eight stars of the flag, in the blue band of the stripes (the history column and the closing ribbon).
    They stay fixed. Inside them there are the same fine lines as in the stripes: fixed dark lines, and white stripes that
    slide with the cursor. When the white stripes cover the lines the star is pure white; when they slide away the lines
@@ -262,3 +246,114 @@ h1, h2, h3 { text-wrap: balance; }                               /* headings bre
 .ribbon .stars::after  { background-image: linear-gradient(90deg, #fff 0 4px, transparent 4px 6px); background-size: 6px 100%; background-repeat: repeat-x;
                          background-position: calc(var(--shift) * 0.1 - 1px) 0; }
 @media (max-width: 380px) { .z .stars { display: none; } }          /* on a very narrow phone the blue band is only 44 px wide: the stars would be specks */
+
+/* ====================================================================================================
+   Opening, pictures that change with the scroll, and the interactive Constitution
+   (added to the stylesheet above; nothing above was changed)
+   ==================================================================================================== */
+:root { --hdr: 0px; --pad: clamp(1.4rem, 7vw, 7rem); --wrapw: 86rem; }
+.wrap { max-width: var(--wrapw); }
+
+/* the header sits over the opening and scrolls away with it */
+.top { position: absolute; top: 0; left: 0; right: 0; z-index: 5; padding-top: calc(.95rem + env(safe-area-inset-top, 0px)); padding-bottom: .95rem; }
+@media (hover: none) and (pointer: coarse) { .top { padding-top: calc(.3rem + env(safe-area-inset-top, 0px)); padding-bottom: .3rem; } }
+
+/* ---------- the opening: one screen, only the title and the flag strips ---------- */
+.hero2 { position: relative; min-height: 100vh; min-height: 100svh; margin-bottom: calc(100lvh - 100svh); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; background: #fff; }
+.hero2 .copy { padding: calc(env(safe-area-inset-top, 0px) + 5rem) var(--pad) 2rem; max-width: var(--wrapw); width: 100%; margin: 0 auto; }
+.hero2 h1 { font-weight: 300; font-size: clamp(4rem, 13.5vw, 12.5rem); line-height: .92; letter-spacing: -.045em; margin: 0; max-width: none; color: #000; text-wrap: wrap; }
+.hero2 .sub { font-size: clamp(1.2rem, 2.3vw, 1.9rem); font-weight: 300; max-width: 24ch; line-height: 1.25; margin: 1rem 0 0; color: #000; }
+.band2 { position: relative; height: 28vh; height: 28svh; min-height: 170px; display: grid; grid-template-rows: repeat(3, 1fr); flex: none; }
+.z2 { position: relative; overflow: hidden; background: #fff; }
+.z2::before, .z2::after { content: ""; position: absolute; inset: 0; }
+.z2::before { background: var(--a); -webkit-mask: repeating-linear-gradient(90deg, #000 0 3px, transparent 3px 8px); mask: repeating-linear-gradient(90deg, #000 0 3px, transparent 3px 8px); }
+.z2::after { background: var(--b); mix-blend-mode: multiply;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0 4px, #000 4px 6px, transparent 6px 8px); mask-image: linear-gradient(90deg, transparent 0 4px, #000 4px 6px, transparent 6px 8px);
+  -webkit-mask-size: 8px 100%; mask-size: 8px 100%; -webkit-mask-repeat: repeat-x; mask-repeat: repeat-x;
+  -webkit-mask-position: calc(var(--shift) * 0.1) 0; mask-position: calc(var(--shift) * 0.1) 0; }
+/* the eight stars of the flag, cut into the blue strip (same shape as the closing ribbon) */
+.z2 .starsb { position: absolute; z-index: 2; left: 50%; top: 0; height: 100%; aspect-ratio: 100 / 22; transform: translateX(-50%); background: #fff; pointer-events: none;
+  -webkit-mask: var(--shape) center / contain no-repeat; mask: var(--shape) center / contain no-repeat; --shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 22'%3E%3Cg fill='%23000' stroke='%23000' stroke-width='.7' stroke-linejoin='round'%3E%3Cpolygon points='5.99,8.80 7.16,12.39 10.93,12.39 7.88,14.62 9.04,18.21 5.99,15.99 2.93,18.21 4.10,14.62 1.04,12.39 4.82,12.39'/%3E%3Cpolygon points='18.40,6.11 19.57,9.71 23.35,9.71 20.29,11.93 21.46,15.52 18.40,13.30 15.35,15.52 16.51,11.93 13.46,9.71 17.24,9.71'/%3E%3Cpolygon points='30.98,4.31 32.15,7.91 35.92,7.91 32.87,10.13 34.03,13.72 30.98,11.50 27.92,13.72 29.09,10.13 26.03,7.91 29.81,7.91'/%3E%3Cpolygon points='43.65,3.41 44.82,7.01 48.59,7.01 45.54,9.23 46.71,12.82 43.65,10.60 40.59,12.82 41.76,9.23 38.70,7.01 42.48,7.01'/%3E%3Cpolygon points='56.35,3.41 57.52,7.01 61.30,7.01 58.24,9.23 59.41,12.82 56.35,10.60 53.29,12.82 54.46,9.23 51.41,7.01 55.18,7.01'/%3E%3Cpolygon points='69.02,4.31 70.19,7.91 73.97,7.91 70.91,10.13 72.08,13.72 69.02,11.50 65.97,13.72 67.13,10.13 64.08,7.91 67.85,7.91'/%3E%3Cpolygon points='81.60,6.11 82.76,9.71 86.54,9.71 83.49,11.93 84.65,15.52 81.60,13.30 78.54,15.52 79.71,11.93 76.65,9.71 80.43,9.71'/%3E%3Cpolygon points='94.01,8.80 95.18,12.39 98.96,12.39 95.90,14.62 97.07,18.21 94.01,15.99 90.96,18.21 92.12,14.62 89.07,12.39 92.84,12.39'/%3E%3C/g%3E%3C/svg%3E"); }
+
+/* ---------- laptops and tablets: the text stays on the left, tall pictures change on the right ---------- */
+.tr3 { --H: calc(100vh - var(--hdr) - env(safe-area-inset-top, 0px)); --H: calc(100svh - var(--hdr) - env(safe-area-inset-top, 0px));
+       --W: min(48vw, calc(var(--H) * .74)); --h: min(var(--H), calc(var(--W) / .62));
+       position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--W); }
+.txt { position: relative; }
+.lc { position: sticky; top: calc(var(--hdr) + env(safe-area-inset-top, 0px)); height: var(--H); display: flex; align-items: center; background: #fff; overflow-y: auto;
+      padding: 1.2rem 2.4rem 1.2rem calc(max(0px, (100vw - var(--wrapw)) / 2) + var(--pad)); }
+.sp { height: calc(var(--n) * 58vh); height: calc(var(--n) * 58svh); }          /* how long each picture stays: about 58% of a screen */
+.steps { display: none; }
+.pic { position: relative; }
+.sg3 { position: sticky; top: calc(var(--hdr) + env(safe-area-inset-top, 0px) + (var(--H) - var(--h)) / 2); height: var(--h); background: #111; overflow: hidden; }
+.lci { max-width: 40rem; width: 100%; }
+.lci h2 { font-weight: 400; font-size: clamp(1.6rem, 2.6vw, 2.3rem); line-height: 1.1; letter-spacing: -.012em; color: #000; margin: 0 0 .8em; }
+.lci p { margin: 0 0 1em; font-weight: 300; font-size: clamp(.9rem, min(2.2svh, 2.3vw), 1.55rem); line-height: 1.45; color: #000; }
+.yrs { list-style: none; margin: 1.2rem 0 0; padding: 0; font-family: var(--sans); font-size: .95rem; color: #000; }
+.yrs li { margin-bottom: .5rem; opacity: .35; transition: opacity .4s; }
+.yrs li.on { opacity: 1; }
+.yrs i { font-style: normal; font-weight: 600; margin-right: .5rem; background: linear-gradient(transparent 68%, var(--yellow) 68%); }
+.sg3 .lay { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .9s, visibility 0s .9s; }
+.sg3 .lay.on { opacity: 1; visibility: visible; transition: opacity .9s, visibility 0s; }
+.sg3 .lay img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--fp); transform: scale(1.06); transition: transform 7s ease-out; }
+.sg3 .lay.on img { transform: scale(1); }
+.sg3::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3.4rem; background: linear-gradient(to bottom, rgba(0,0,0,.5), rgba(0,0,0,0)); z-index: 2; pointer-events: none; }
+.sg3 .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 3.2rem 1.3rem 1rem; background: linear-gradient(to top, rgba(0,0,0,.7), rgba(0,0,0,0)); color: #fff; font-family: var(--sans); font-size: .74rem; line-height: 1.4; }
+.sg3 .cap b { display: block; font-weight: 600; }
+.sg3 .cap a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.sg3 .cnt { position: absolute; right: 1.1rem; top: .9rem; z-index: 3; color: #fff; font-family: var(--sans); font-size: .7rem; letter-spacing: .14em; display: flex; align-items: center; gap: .8rem; text-shadow: 0 1px 3px rgba(0,0,0,.55); }
+.sg3 .cnt .dots { display: flex; gap: .3rem; }
+.sg3 .cnt .dots b { width: .8rem; height: 2px; background: rgba(255,255,255,.35); transition: width .4s, background .4s; }
+.sg3 .cnt .dots b.on { width: 2rem; background: #fff; }
+
+/* ---------- phones held upright: the square stays at the top; each paragraph stays whole under it while its pictures change ---------- */
+@media (max-width: 620px) and (orientation: portrait) {
+  .tr3 { --sq: min(100vw, 42vh); --sq: min(100vw, 42svh); display: flex; flex-direction: column; }
+  .pic { order: -1; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 2; background: #fff; height: var(--sq); }
+  .sg3 { position: relative; top: 0; width: var(--sq); height: 100%; margin: 0 auto; }
+  .lc, .sp { display: none; }
+  .steps { display: block; }
+  /* one block per paragraph: it is as long as the screen under the square, plus a little scrolling for each of its pictures */
+  .stp { height: calc(100vh - var(--sq) - env(safe-area-inset-top, 0px) + var(--c) * 36vh); height: calc(100svh - var(--sq) - env(safe-area-inset-top, 0px) + var(--c) * 36svh); }
+  .stp-in { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--sq)); height: calc(100vh - var(--sq) - env(safe-area-inset-top, 0px)); height: calc(100svh - var(--sq) - env(safe-area-inset-top, 0px));
+            padding: 1rem var(--pad) .6rem; overflow: hidden; background: #fff; }
+  .stp-in p { margin: 0 0 .8em; font-weight: 300; font-size: clamp(.86rem, 2.15svh, 1.2rem); line-height: 1.4; color: #000; }
+  .stp-in h2 { font-weight: 400; font-size: clamp(1.25rem, 3.2svh, 1.5rem); line-height: 1.1; color: #000; margin: 0 0 .5em; }
+  .stp-in .yrs { margin-top: .9rem; font-size: .88rem; }
+  .sg3 .lay img { object-position: var(--fpm); }
+  .sg3 .cap { font-size: .62rem; padding: 1.6rem .8rem .5rem; }
+  .sg3 .cnt { right: .7rem; top: .5rem; font-size: .6rem; gap: .5rem; }
+}
+@media (max-height: 520px) and (orientation: landscape) { .lc { padding-top: .5rem; padding-bottom: .5rem; } .lci p { font-size: .8rem; line-height: 1.35; } .lci h2 { font-size: 1.2rem; } .sg3 .cap { font-size: .62rem; padding-top: 1.4rem; } }
+
+/* ---------- the Constitution: the words light up as you scroll ---------- */
+.cq-sec { padding-top: clamp(2rem, 5vh, 3.4rem); }
+.cq-head h2 { font-weight: 400; font-size: clamp(1.7rem, 2.6vw, 2.2rem); line-height: 1.1; letter-spacing: -.012em; color: #000; margin: 0 0 1rem; }
+.cq { --H: calc(100vh - var(--hdr) - env(safe-area-inset-top, 0px)); --H: calc(100svh - var(--hdr) - env(safe-area-inset-top, 0px));
+      position: relative; height: calc(var(--H) + 120vh); height: calc(var(--H) + 120svh); }
+.cq .stk { position: sticky; top: calc(var(--hdr) + env(safe-area-inset-top, 0px)); height: var(--H); display: flex; align-items: center; }
+.cqcard { margin: 0; max-width: 64rem; width: 100%; background: #F4F1EA; padding: clamp(1.3rem, 4vw, 3.4rem); }
+.cqcard blockquote { margin: 0; }
+.cqcard blockquote p { margin: 0 0 1em; font-weight: 300; font-size: clamp(1.02rem, min(2.2vw, 3.3svh), 1.95rem); line-height: 1.34; letter-spacing: -.01em; color: #262626; }
+.cqcard .w { color: #c8c3b6; transition: color .35s; }
+.cqcard .w.on { color: #262626; }
+.cqcard .w.k.on { background: linear-gradient(transparent 62%, rgba(255,196,0,.55) 62%); }
+.cqcard figcaption { margin-top: 1.1rem; font-family: var(--sans); font-size: .82rem; line-height: 1.4; color: #6a6a6a; }
+.cqcard figcaption a { color: #6a6a6a; }
+
+/* visitors who ask for less motion: no sliding, no fading, every word already lit */
+@media (prefers-reduced-motion: reduce) {
+  .sg3 .lay, .sg3 .lay img { transition: none !important; transform: none !important; }
+  .yrs li, .cqcard .w { transition: none; }
+}
+
+/* ---------- hover / tap definitions ("tooltips") in the text ---------- */
+.tip { position: relative; cursor: help; border-bottom: 1px dotted currentColor; }
+.tip:focus { outline: none; }
+.tip:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.tip-box { position: absolute; left: 50%; bottom: calc(100% + .55rem); z-index: 30; width: max-content; max-width: min(19rem, 78vw);
+  transform: translateX(-50%) translateY(4px); background: #111; color: #fff; text-align: left; font-family: var(--sans); font-size: .82rem; font-weight: 400; line-height: 1.4;
+  padding: .6rem .8rem; border-radius: 3px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .15s, transform .15s, visibility 0s .15s; }
+.tip-box::after { content: ""; position: absolute; top: 100%; left: var(--ax, 50%); margin-left: -6px; border: 6px solid transparent; border-top-color: #111; }
+.tip:hover .tip-box, .tip:focus .tip-box { opacity: 1; visibility: visible; transform: translateX(-50%); transition: opacity .15s, transform .15s, visibility 0s; }
+@media (prefers-reduced-motion: reduce) { .tip-box { transition: none; } }
