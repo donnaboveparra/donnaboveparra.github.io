@@ -1,0 +1,219 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Venezuela: Child mortality rate (under age 5), 1960–2024",
+    "subtitle": [
+      "Long-term public health gains, economic crisis, and US sanctions",
+      "Source: UN Inter-agency Group for Child Mortality Estimation (IGME), via Our World in Data API"
+    ],
+    "anchor": "start",
+    "fontSize": 20,
+    "subtitleFontSize": 12,
+    "subtitleColor": "#666666"
+  },
+  "width": 700,
+  "height": 400,
+  "data": {
+    "url": "https://ourworldindata.org/grapher/child-mortality-igme.csv?v=1&csvType=full&useColumnShortNames=false",
+    "format": {"type": "csv"}
+  },
+  "transform": [
+    {"filter": "datum.Code == 'VEN'"},
+    {
+      "fold": [
+        "Child mortality rate - Sex: all - Age: under 5",
+        "Observation value",
+        "Child mortality rate"
+      ],
+      "as": ["indicator", "raw_val"]
+    },
+    {"calculate": "toNumber(datum.Year)", "as": "year"},
+    {"calculate": "toNumber(datum.raw_val)", "as": "mortality_pct"},
+    {"filter": "isValid(datum.mortality_pct) && datum.year >= 1960"}
+  ],
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "start": 1960,
+            "end": 1999,
+            "period": "Public health expansion & oil instability",
+            "color": "#F3E7D3"
+          },
+          {
+            "start": 1999,
+            "end": 2014,
+            "period": "Oil boom and state social programs",
+            "color": "#DCEAF5"
+          },
+          {
+            "start": 2014,
+            "end": 2024,
+            "period": "Economic crisis, health strain & sanctions",
+            "color": "#F4DEDE"
+          }
+        ]
+      },
+      "mark": {"type": "rect", "opacity": 0.45},
+      "encoding": {
+        "x": {
+          "field": "start",
+          "type": "quantitative",
+          "scale": {"domain": [1960, 2024]}
+        },
+        "x2": {"field": "end"},
+        "y": {"datum": 0, "type": "quantitative", "scale": {"zero": true}},
+        "y2": {"datum": 9},
+        "color": {
+          "field": "color",
+          "type": "nominal",
+          "scale": null,
+          "legend": null
+        },
+        "tooltip": {
+          "field": "period",
+          "type": "nominal",
+          "title": "Historical period"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#003DA5",
+        "strokeWidth": 2.5,
+        "point": {"filled": true, "size": 22}
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {"domain": [1960, 2024]},
+          "axis": {
+            "title": "Year",
+            "format": "d",
+            "tickCount": 12,
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "mortality_pct",
+          "type": "quantitative",
+          "scale": {"domain": [0, 8.5]},
+          "axis": {
+            "title": "Under-5 mortality rate (%)",
+            "format": ".1f",
+            "grid": true,
+            "gridColor": "#FFFFFF"
+          }
+        },
+        "order": {"field": "year", "type": "quantitative"},
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "quantitative",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "mortality_pct",
+            "type": "quantitative",
+            "title": "Under-5 mortality (%)",
+            "format": ".2f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "year": 1961,
+            "label": "1961 Constitution & health expansion",
+            "kind": "Political"
+          },
+          {
+            "year": 1976,
+            "label": "Oil industry nationalized",
+            "kind": "Economic"
+          },
+          {
+            "year": 1983,
+            "label": "Black Friday: currency devaluation",
+            "kind": "Economic"
+          },
+          {"year": 1989, "label": "Caracazo protests", "kind": "Political"},
+          {"year": 1999, "label": "Chávez takes office", "kind": "Political"},
+          {
+            "year": 2003,
+            "label": "Barrio Adentro healthcare mission",
+            "kind": "Health & Social"
+          },
+          {"year": 2013, "label": "Maduro takes office", "kind": "Political"},
+          {
+            "year": 2014,
+            "label": "Global oil-price collapse",
+            "kind": "Economic"
+          },
+          {
+            "year": 2016,
+            "label": "Acute medicine & hospital shortages",
+            "kind": "Health & Social"
+          },
+          {
+            "year": 2017,
+            "label": "US financial sanctions",
+            "kind": "Sanctions"
+          },
+          {
+            "year": 2019,
+            "label": "US sanctions on oil sector",
+            "kind": "Sanctions"
+          },
+          {
+            "year": 2020,
+            "label": "COVID-19 pandemic onset",
+            "kind": "Health & Social"
+          }
+        ]
+      },
+      "mark": {"type": "rule", "strokeWidth": 1.3, "strokeDash": [4, 3]},
+      "encoding": {
+        "x": {"field": "year", "type": "quantitative"},
+        "color": {
+          "field": "kind",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Political", "Economic", "Health & Social", "Sanctions"],
+            "range": ["#526D82", "#A67C52", "#16856B", "#7B4AB5"]
+          },
+          "legend": {
+            "title": "Event category",
+            "orient": "bottom",
+            "columns": 4
+          }
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "quantitative",
+            "title": "Year",
+            "format": "d"
+          },
+          {"field": "label", "type": "nominal", "title": "Historical event"},
+          {"field": "kind", "type": "nominal", "title": "Category"}
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelColor": "#555555",
+      "titleColor": "#333333"
+    }
+  }
+}
