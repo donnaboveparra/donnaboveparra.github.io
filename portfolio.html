@@ -237,22 +237,17 @@
         <div class="chart-description">
           <h3>Section 1: API</h3>
           <p>
-            The data for this chart was extracted from the World Bank World Development Indicators
-            (WDI) API. Starting from the base URL (https://api.worldbank.org/v2), I retrieved the data
-            by adding the following elements:
-            (1) the country code for Venezuela (VEN);
-            (2) the indicator code that identifies the series, in this case GDP per capita in current
-            US$ (NY.GDP.PCAP.CD);
-            (3) the format in which the API returns the information (format=json);
-            (4) the date range (date=1970:2025); and
-            (5) the number of observations per page, so the API returns the whole selected period in
-            one response (per_page=100).
+            The data for this chart was extracted from the Our World in Data API. Starting from the base URL (https://ourworldindata.org/grapher/), I retrieved the data by adding the following elements:
+            (1) the indicator for the data to request it with the format for the data (child-mortality-igme.csv);
+            (2) the query parameters (v=1&csvType=full&useColumnShortNames=false);
+            (3) filtering the data for Venezuela, using the country code (VEN) ({"filter": "datum.Code == 'VEN'"});
+	          (4) structuring the data, specifying the indicator (Child mortality rate – Sex: all – Age: under 5) and its numerical value (Child mortality rate);
+            (5) converting the year and mortality observations into numerical variables ({"calculate": "toNumber(datum.Year)", "as": "year"} and {"calculate": "toNumber(datum.raw_val)", "as": "mortality_pct"});
+            (6) selecting the time period and removing invalid values ({"filter": "isValid(datum.mortality_pct) && datum.year >= 1960"}).
           </p>
           <p>
-            <a href="https://api.worldbank.org/v2/country/VEN/indicator/NY.GDP.PCAP.CD?format=json&amp;date=1970:2025&amp;per_page=100" target="_blank" rel="noopener noreferrer">The API URL</a>
-            for this chart returns the data in a tidy JSON format. The first section contains the
-            metadata of the request, while the second contains the relevant data observations.
-            Finally, I used Vega-Lite to prepare the data for the visualization.
+            <a href="https://ourworldindata.org/grapher/child-mortality-igme.csv?v=1&csvType=full&useColumnShortNames=false" target="_blank" rel="noopener noreferrer">The API url</a>
+            for this chart returns the data in a csv format. Then, I used Vega-Lite to filter the data to Venezuela and create the visualization.
           </p>
         </div>
         <figure id="Location12"></figure>
@@ -524,8 +519,7 @@ let figure_11_spec =
   "cc4_improvedchart.json";
 vegaEmbed('#Location11', figure_11_spec);
 
-let figure_12_spec =
-  "api-chart.json";
+let figure_12_spec = "vzla-api-chart.json";
 vegaEmbed('#Location12', figure_12_spec);
 
 let figure_13_spec =
