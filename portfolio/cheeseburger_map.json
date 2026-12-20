@@ -38,7 +38,7 @@
     },
     {
       "data": {
-        "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/cheeseburger_map_data.csv",
+        "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/portfolio%20data/cheeseburger_map_data.csv",
         "format": {
           "type": "csv",
           "parse": {
