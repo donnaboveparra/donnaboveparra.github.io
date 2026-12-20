@@ -246,7 +246,7 @@
   "resolve": {"scale": {"color": "shared"}},
   "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
   "data": {
-    "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/cheeseburger_price_data.csv",
+    "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/portfolio%20data/cheeseburger_price_data.csv",
     "format": {"type": "csv", "parse": {"year": "number", "price": "number"}}
   }
 }
