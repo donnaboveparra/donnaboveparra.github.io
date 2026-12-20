@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "data": {
-    "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/SLUEM1524ZSBRA.csv"
+    "url": "https://raw.githubusercontent.com/donnaboveparra/donnaboveparra.github.io/refs/heads/main/portfolio%20data/SLUEM1524ZSBRA.csv"
   },
   "title": {
     "text": "Youth Unemployment Rate in Brazil",
