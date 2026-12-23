@@ -74,7 +74,7 @@ var INTROS = [
 */
 var PROJECTS = [
   {
-    url: "https://donnaboveparra.github.io/rome-rentals.html",
+    url: "https://donnaboveparra.github.io/directory/rome-rentals.html",
     en: { title: "Short-term rentals in Rome: a policy lab",
           desc:  "Test how thresholds on estimated booked nights and days available change the picture, where listings concentrate relative to residents, and how Rome compares with Florence, Venice, Barcelona and Amsterdam." },
     it: { title: "Affitti brevi a Roma: laboratorio di politiche",
@@ -86,7 +86,7 @@ var PROJECTS = [
     pageLanguage: ["it", "en", "es"]
   },
   {
-    url: "https://donnaboveparra.github.io/rome-visitors.html",
+    url: "https://donnaboveparra.github.io/directory/rome-visitors.html",
     en: { title: "Visitors and cultural sites in Rome",
           desc:  "Where visits to Rome's museums and monuments concentrate, how much tickets bring in, and which quieter places are a few minutes' walk from the most crowded ones, on an interactive map." },
     it: { title: "Visitatori e luoghi della cultura a Roma",
@@ -98,7 +98,7 @@ var PROJECTS = [
     pageLanguage: ["it", "en", "es"]
   },
   {
-    url: "https://donnaboveparra.github.io/rome-transit.html",
+    url: "https://donnaboveparra.github.io/directory/rome-transit.html",
     en: { title: "How far is the stop? Public transport access in Rome",
           desc:  "How many Romans live within walking distance of a metro, tram, train or bus stop, mapped by neighbourhood and Municipio. Change the walking time, or click anywhere to find the nearest stop." },
     it: { title: "Quanto dista la fermata? L’accesso al trasporto pubblico a Roma",
