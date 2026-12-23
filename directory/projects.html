@@ -2,80 +2,110 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Donnatella Bove Parra</title>
 <meta name="description" content="Interactive data projects on tourism, energy and territory.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Donnatella Bove Parra">
+<meta property="og:description" content="Interactive data projects on tourism, energy and territory.">
+<!-- Add a 1200x630 image to your repository and uncomment:
+<meta property="og:image" content="https://donnaboveparra.github.io/og.jpg"> -->
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1411" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232A1713'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23D9622F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 <style>
+:root{
+  --paper:#FFFFFF;--ink:#2A1713;--muted:#6B5F5A;--hair:#E7DFDA;--wash:#F7F3F0;--acc:#D9622F;
+  --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#1B1411;--ink:#F6EDE8;--muted:#B5A59D;--hair:#3A2E29;--wash:#241B17;--acc:#F08A5A}
+}
+:root[data-theme="dark"]{--paper:#1B1411;--ink:#F6EDE8;--muted:#B5A59D;--hair:#3A2E29;--wash:#241B17;--acc:#F08A5A}
+html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-underline-offset:.18em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:2px}
+ul{list-style:none;margin:0;padding:0}
+p,dl,dd,h1,h2,h3{margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-:root{--paper:#FFFFFF;--ink:#0E0E0E;--muted:#666666;--rule:#0E0E0E;--hair:#D9D9D9;--link:#0E0E0E;--hot:#D7261E;
---sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
-@media (prefers-color-scheme:dark){:root{--paper:#121212;--ink:#F2F2F2;--muted:#A0A0A0;--rule:#F2F2F2;--hair:#333333;--link:#F2F2F2;--hot:#FF5A50}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.6}
-a{color:var(--link);text-underline-offset:.18em}
-a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:2px}
-.work{list-style:none;margin:0;padding:0}
-dl{margin:0;font-size:.875rem}
-dd{margin:0}
-.lang button{font:500 .9375rem/1 var(--sans);border:0;cursor:pointer}
-.work p{margin:0}
-.page{max-width:72rem;margin:0 auto;padding:0 1.5rem 4rem}
-.top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:1.5rem;row-gap:.5rem;padding:1.25rem 0 1.75rem;border-bottom:2px solid var(--rule)}
-.bar{grid-column:2;grid-row:1;display:flex;justify-content:flex-end;margin:0}
-.lang{display:inline-flex;gap:1.25rem}
-.lang button{background:transparent;color:var(--muted);padding:.25rem 0;border-bottom:2px solid transparent}
+.wrap{max-width:76rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+
+/* Header: small name, role, language */
+.hd .wrap{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding-top:1rem;padding-bottom:1rem}
+.brand{display:flex;align-items:baseline;gap:1rem;text-decoration:none;color:var(--ink)}
+.nm{font-weight:600;font-size:1.0625rem;letter-spacing:-.01em}
+.nm::before{content:"";display:inline-block;width:.55em;height:.55em;border-radius:50%;background:var(--acc);margin-right:.55em;vertical-align:.05em}
+.rl{display:none;color:var(--muted);font-size:.9375rem}
+.lang{display:inline-flex;gap:1.1rem}
+.lang button{font:500 .9375rem/1 var(--sans);background:transparent;color:var(--muted);border:0;border-bottom:2px solid transparent;padding:.35rem 0;cursor:pointer}
 .lang button:hover{color:var(--ink)}
-.lang button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--hot)}
-h1{grid-column:1;grid-row:1;font:600 clamp(1.5rem,2.6vw,2rem)/1.15 var(--sans);letter-spacing:-.025em;margin:0}
-.role{grid-column:1/-1;font:500 1rem/1.4 var(--sans);margin:1.25rem 0 0}
-.intro{grid-column:1/-1;color:var(--muted);max-width:56ch;margin:0}
-main{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
-h2{font:500 .9375rem/1.2 var(--sans);color:var(--muted);margin:1.5rem 0}
-.work li{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;padding:1.75rem 0;border-top:1px solid var(--hair)}
-.work li:first-child{border-top:0;padding-top:0}
-.work h3{font:500 clamp(1.6rem,3.6vw,2.6rem)/1.1 var(--sans);letter-spacing:-.025em;margin:0 0 .7rem}
-.work h3 a{color:var(--ink);text-decoration:none;background:linear-gradient(var(--hot),var(--hot)) 0 100%/0 2px no-repeat;transition:background-size .2s}
-.work h3 a:hover{background-size:100% 2px}
-.work p{color:var(--muted);max-width:56ch;font-size:1.0625rem}
-dl div{display:grid;grid-template-columns:6.5rem 1fr;gap:.5rem;padding:.25rem 0}
-dt{color:var(--muted)} .soon{color:var(--muted)}
+.lang button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--acc)}
+/* The colour scale from the tourism map */
+.ramp{display:flex;height:6px}
+.ramp i{flex:1}
 
-.shot{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--hair);background:var(--hair)}
-.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+/* Hero */
+.hero{padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,5vw,4rem)}
+h1{font:600 clamp(1.9rem,4.2vw,3.4rem)/1.1 var(--serif);letter-spacing:-.02em;max-width:22em;text-wrap:balance}
+
+/* Projects */
+.work>li{display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;padding:2.25rem 0;border-top:1px solid var(--hair)}
+.work>li:last-child{border-bottom:1px solid var(--hair)}
+.text{display:flex;flex-direction:column;justify-content:space-between;gap:1.75rem}
+.work h3{font:600 clamp(1.625rem,3vw,2.4rem)/1.08 var(--serif);letter-spacing:-.02em;margin:0 0 .85rem;text-wrap:balance}
+.work h3 a{color:var(--ink);text-decoration:none;background:linear-gradient(var(--acc),var(--acc)) 0 100%/0 3px no-repeat;padding-bottom:.08em;transition:background-size .25s}
+.work h3 a:hover{background-size:100% 3px}
+.work .desc{color:var(--muted);max-width:46ch;font-size:1.0625rem}
+dl{font-size:.9375rem}
+dl>div{display:grid;grid-template-columns:7.5rem 1fr;gap:.75rem;padding:.5rem 0;border-top:1px solid var(--hair)}
+dt{color:var(--muted)}
+.soon{color:var(--muted)}
+
+.shot{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--hair);background:var(--wash)}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.035)}
 .shot iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
 .shot .cover{position:absolute;inset:0}
-.shot:hover{border-color:var(--ink)}
+.shot.noimg{background:repeating-linear-gradient(135deg,var(--wash) 0 12px,var(--paper) 12px 24px)}
+.shot.noimg img{display:none}
+.shot.noimg::after{content:attr(data-file);position:absolute;left:1rem;bottom:.75rem;font-size:.8125rem;color:var(--muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .shot img{filter:brightness(.92)}}
+:root[data-theme="dark"] .shot img{filter:brightness(.92)}
 
+@media (min-width:48rem){.rl{display:inline}}
 @media (min-width:56rem){
- main{grid-template-columns:9rem minmax(0,1fr)}
- h2{margin:1.75rem 0 0}
- .work{padding-top:1.25rem}
- .work li{grid-template-columns:minmax(0,1fr) 16rem;gap:2.5rem}
- .work li.has-shot{grid-template-columns:20rem minmax(0,1fr);grid-template-areas:"shot main" "shot dl";column-gap:2.5rem;row-gap:.75rem;align-items:start}
- .work li.has-shot .shot{grid-area:shot}
- .work li.has-shot .main{grid-area:main}
- .work li.has-shot dl{grid-area:dl}
+  .work>li{padding:3rem 0}
+  .work>li.has-shot{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:3rem;align-items:stretch}
 }
-@media (max-width:36rem){.top{grid-template-columns:minmax(0,1fr)}.bar{grid-column:1;grid-row:2;justify-content:flex-start;margin:.5rem 0 0}.role{margin-top:1rem}}
-footer{margin-top:3rem;padding-top:1.25rem;border-top:2px solid var(--rule);display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-size:.9375rem}
-footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hot)}
 
+footer{margin-top:2.5rem;padding:1.25rem 0 3rem;display:flex;flex-wrap:wrap;gap:.75rem 2rem;align-items:baseline;font-size:1.0625rem}
+footer a{text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:.05em}
+footer a:hover{border-bottom-color:var(--ink)}
+footer small{margin-left:auto;color:var(--muted);font-size:.875rem}
+
+@media (prefers-reduced-motion:reduce){.shot img,.work h3 a{transition:none}.shot:hover img{transform:none}}
 </style>
 </head>
 <body>
-<div class="page">
-  <header class="top">
-    <div class="bar"><div class="lang" id="lang" role="group" aria-label="Language / Lingua / Idioma"></div></div>
-    <h1 id="name"></h1>
-    <p class="role" id="role"></p>
-    <p class="intro" id="intro"></p>
-  </header>
+<header class="hd">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="nm" id="nm"></span><span class="rl" id="rl"></span></a>
+    <div class="lang" id="lang" role="group" aria-label="Language / Lingua / Idioma"></div>
+  </div>
+</header>
+<div class="ramp" aria-hidden="true"><i style="background:#A3C244"></i><i style="background:#DADD8F"></i><i style="background:#F5D7A1"></i><i style="background:#EFA862"></i><i style="background:#E06B50"></i><i style="background:#C8433A"></i><i style="background:#861D14"></i></div>
+<div class="wrap">
   <main>
-    <h2 id="projectsTitle"></h2>
+    <section class="hero"><h1 id="statement"></h1></section>
+    <h2 class="sr" id="projectsTitle"></h2>
     <noscript><p>This page needs JavaScript to show the projects. Esta página necesita JavaScript.</p></noscript>
     <ul class="work" id="work"></ul>
   </main>
@@ -91,11 +121,11 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hot
   }
   var LANGS = [{ code: "en", label: "English" }, { code: "it", label: "Italiano" }, { code: "es", label: "Español" }];
   var UI = {
-    en: { title: "Data and policy projects", projects: "Projects", data: "Data", tools: "Tools", lang: "Page language", soon: "Link coming soon",
+    en: { title: "Data and policy projects", projects: "Projects", data: "Data", tools: "Tools", lang: "Page language", soon: "Link coming soon", email: "Email", cv: "CV",
           names: { en: "English", it: "Italian", es: "Spanish" } },
-    it: { title: "Progetti di dati e policy", projects: "Progetti", data: "Dati", tools: "Strumenti", lang: "Lingua pagina", soon: "Link in arrivo",
+    it: { title: "Progetti di dati e policy", projects: "Progetti", data: "Dati", tools: "Strumenti", lang: "Lingua pagina", soon: "Link in arrivo", email: "Email", cv: "CV",
           names: { en: "Inglese", it: "Italiano", es: "Spagnolo" } },
-    es: { title: "Proyectos de datos y políticas públicas", projects: "Proyectos", data: "Datos", tools: "Herramientas", lang: "Idioma", soon: "Enlace próximamente",
+    es: { title: "Proyectos de datos y políticas públicas", projects: "Proyectos", data: "Datos", tools: "Herramientas", lang: "Idioma", soon: "Enlace próximamente", email: "Correo", cv: "CV",
           names: { en: "Inglés", it: "Italiano", es: "Español" } }
   };
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -110,18 +140,34 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hot
     });
   }
 
-  function render(lang) {
+  function watchImages() {
+    Array.prototype.forEach.call(document.querySelectorAll(".shot img"), function (img) {
+      function miss() { img.parentNode.classList.add("noimg"); }
+      if (img.complete && img.naturalWidth === 0) miss();
+      img.addEventListener("error", miss);
+    });
+  }
+
+  function render(lang, remember) {
     var t = UI[lang], intro = INTROS[(SITE.introChoice || 1) - 1] || INTROS[0];
     document.documentElement.lang = lang;
     document.title = SITE.name + " – " + t.title;
-    $("name").textContent = SITE.name;
-    $("role").textContent = pick(ROLE, lang);
-    $("intro").textContent = pick(intro, lang);
+
+    $("nm").textContent = SITE.name;
+    $("rl").textContent = pick(ROLE, lang);
+    $("statement").textContent = pick(intro, lang);
     $("projectsTitle").textContent = t.projects;
 
-    Array.prototype.forEach.call($("lang").children, function (b) {
-      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
-    });
+    $("lang").innerHTML = LANGS.map(function (l) {
+      return '<button type="button" data-lang="' + l.code + '" aria-pressed="' + (l.code === lang) + '">' + l.label + "</button>";
+    }).join("");
+
+    var links = (SITE.links || []).slice();
+    if (SITE.email) links.unshift({ label: t.email, url: "mailto:" + SITE.email });
+    if (SITE.cv) links.push({ label: t.cv, url: SITE.cv });
+    $("links").innerHTML = links.map(function (l) {
+      return '<a href="' + esc(l.url) + '">' + esc(l.label) + "</a>";
+    }).join("") + "<small>© " + new Date().getFullYear() + " " + esc(SITE.name) + "</small>";
 
     $("work").innerHTML = PROJECTS.map(function (p) {
       var text = p[lang] || p.en || {};
@@ -136,7 +182,7 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hot
           ? '<img src="' + esc(p.image) + '" alt="" loading="lazy">'
           : '<iframe src="' + esc(url) + '" title="" loading="lazy" tabindex="-1" scrolling="no"></iframe>';
         var cover = url ? '<a class="cover" href="' + esc(url) + '" tabindex="-1" aria-hidden="true"></a>' : "";
-        shot = '<div class="shot" aria-hidden="true">' + inner + cover + "</div>";
+        shot = '<div class="shot" aria-hidden="true" data-file="' + esc(p.image || "") + '">' + inner + cover + "</div>";
       }
 
       var langs = p.pageLanguage ? [].concat(p.pageLanguage) : [];
@@ -146,25 +192,25 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hot
       if (langs.length) rows += "<div><dt>" + t.lang + "</dt><dd>" + esc(langs.map(function (c) { return t.names[c] || c; }).join(", ")) + "</dd></div>";
       if (!url) rows += '<div><dt></dt><dd class="soon">' + t.soon + "</dd></div>";
 
-      return '<li class="' + (shot ? "has-shot" : "") + '">' + shot + '<div class="main"><h3>' + h + "</h3><p>" + desc + "</p></div><dl>" + rows + "</dl></li>";
+      return '<li class="' + (shot ? "has-shot" : "") + '">' + shot +
+        '<div class="text"><div class="main"><h3>' + h + '</h3><p class="desc">' + desc + "</p></div><dl>" + rows + "</dl></div></li>";
     }).join("");
+    watchImages();
     fit();
+
+    if (remember) {
+      try { var u = new URL(location.href); u.searchParams.set("lang", lang); history.replaceState(null, "", u.pathname + u.search + u.hash); } catch (e) {}
+    }
   }
 
   function init() {
-    $("lang").innerHTML = LANGS.map(function (l) {
-      return '<button type="button" data-lang="' + l.code + '" aria-pressed="false">' + l.label + "</button>";
-    }).join("");
     $("lang").addEventListener("click", function (e) {
-      var b = e.target.closest("button"); if (b) render(b.getAttribute("data-lang"));
+      var b = e.target.closest("button"); if (b) render(b.getAttribute("data-lang"), true);
     });
-    $("links").innerHTML = SITE.links.map(function (l) {
-      return '<a href="' + esc(l.url) + '">' + esc(l.label) + "</a>";
-    }).join("");
     window.addEventListener("resize", fit);
     var q = ""; try { q = new URLSearchParams(location.search).get("lang") || ""; } catch (e) {}
     var n = (q || navigator.language || "en").toLowerCase().slice(0, 2);
-    render(UI[n] ? n : "en");
+    render(UI[n] ? n : "en", false);
   }
   init();
 })();
