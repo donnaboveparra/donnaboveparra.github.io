@@ -95,12 +95,9 @@
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>The state boundaries come from Provita. Oil blocks and field data was merged using Provita, Transparencia Venezuela, GEM and Prof. Carlos González datasets. All names were translated from Spanish into English, preserving all special characters. 
-           The following blocks were placed manually to correct the location due to overlapping state boundaries: Mene Grande, Catatumbo and La Ceiba in Zulia, and Moruy blocks I and IV as offshore.</p>
-        <p>I grouped blocks and fields based on its location in the basin and sub-area, and then matched the operators with the countries manually. 
-            The blocks that have no polygon are shown as squares or approximate rectangles. 
-            34 fields had no coordinates (latitude and longitude), so these were added manually, based on satellite data. 
-            Each field was matched to a block: first by lying inside it, then by the operator’s name, then by the nearest block.</p>
+        <p>The map was built with Python through Colab. The 
+          <a href="https://colab.research.google.com/drive/16-RenXgCWe9Pgq_9FVURBxCsvNG3NxkS?usp=sharing" target="_blank" rel="noopener noreferrer">notebook</a> is linked and also available in the repository.
+          I downloaded each file manually (linked in the file) and uploaded them to clean, merge and design the visualization.</p>
       </div>
     </details>
     <!-- Note to self: To add a dropdown to another section, copy the <details> block above. -->
@@ -145,8 +142,8 @@
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>Each item was placed in a region based on its coordinates, following the same rules as visualization #1. The GEM trackers were filtered to all those running in Venezuela (i.e., excluding two gas pipelines running across borders, Trans-Caribbean and Dragon, and Venezuela-Colombia which was cancelled). All routes were simplified to about 200 meters.</p>
-        <p>The location of the refineries and upgraders were double-checked with public sources. All installed capacities are estimated, nameplate, not what they process. To improve the visualization, Amuay and Cardón are shown when zooming to Falcón and Paraguaná, given both are part of the Paraguaná Refinery Complex. The four upgraders at José in Anzoátegui share one location, so they are one dot on the map.</p>
+        <p>The map was built using Python through Colab. I used Provita’s files for the blocks, as in visualization #1, and downloaded the other files manually and uploaded them all. 
+          The <a href="https://colab.research.google.com/drive/1ASqzxvy9TCpXgR56_TRQjpmJFQ-QeFw4?usp=sharing" target="_blank" rel="noopener noreferrer">notebook</a>; is linked and available in the repository.</p>
       </div>
     </details>
   </article>
@@ -194,6 +191,7 @@
     <p>To find out why, I split the light around each refinery into three zones: the plant, its gas flares, and the surrounding area, to build an interactive map to explore the zones by year and consider the activity.</p>
     <div class="chart" id="Location7" data-label="Chart 7 goes here"></div>
     <p class="source">Sources: Night-time light: <a href="https://blackmarble.gsfc.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Black Marble</a>, product VNP46A4 (annual composite), from the VIIRS instrument on the Suomi NPP satellite, obtained from NASA’s LAADS DAAC. Reference: <a href="https://doi.org/10.1016/j.rse.2018.03.017" target="_blank" rel="noopener noreferrer">Román et al. (2018)</a>. Refinery throughput: Energy Institute, <a href="https://www.energyinst.org/statistical-review/home" target="_blank" rel="noopener noreferrer">Statistical Review of World Energy 2026</a> (includes data from ICIS and S&amp;P Global Energy). Locations of the refineries and upgraders (approximate): Wikipedia, the ends of Global Energy Monitor pipelines, and Mapcarta. Blackouts named under the year: <a href="https://www.pbs.org/newshour/world/most-of-venezuela-suffers-power-outage" target="_blank" rel="noopener noreferrer">March 2019</a> and <a href="https://www.pbs.org/newshour/world/venezuelan-government-blames-sabotage-as-capital-city-faces-major-power-outage" target="_blank" rel="noopener noreferrer">30 August 2024</a> (Associated Press, via PBS NewsHour). Country outline: boundary file supplied with the Global Solar Atlas download (World Bank Group). State boundaries and the Guayana Esequiba: Instituto Geográfico de Venezuela Simón Bolívar (IGVSB), via <a href="https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita’s geoportal</a>. The light was grouped into three zones around each plant and shown as a percentage of each place’s own usual level. International boundaries: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (public domain).</p>
+    <p>Note: Bajo Grande, Puerto La Cruz and San Roque are located within residential areas. Therefore, the light recorded in these areas might also include that originating from nearby areas. Additionally, since annual averages are used, power outages lasting days or weeks have a minimal impact on the results visualized here. For this reasons, a more refined map would require data broken down month-by-month.</p>
     <details class="how">
       <summary>Key finding</summary>
       <div class="body">
@@ -205,10 +203,8 @@
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>El conjunto de datos VNP46A4 se obtuvo a través de NASA Earthdata y el paquete de código abierto blackmarblepy. Los datos se promedian por píxel para todos los años, considerando si el centro de cada píxel cae dentro de las áreas delimitadas: la iluminación de la planta (en un radio de aproximadamente 1,5 km de la refinería), la quema de gas (antorchas) y el entorno circundante (de 5 a 10 km). Cada zona se representa como un porcentaje de su nivel habitual de luminosidad: «iluminada» (60 % o más), «tenuemente iluminada» (30–60 %) y «oscura» (menos del 30 %). Para cada periodo, el valor promedio corresponde a la media de los porcentajes anuales registrados en dicho lapso; la variación se expresa mediante la desviación estándar —en puntos porcentuales—, lo que permite medir cuánto difiere un año de otro.</p>
-        <p>Se utilizó SciPy para procesar los archivos ráster de iluminación nocturna y añadir un efecto de resplandor; Pillow para generar la imagen anual de iluminación nocturna; Rasterio para calcular la suma de la luz dentro de la refinería (delimitada por un círculo); y Affine para asignar los píxeles a sus coordenadas geográficas.</p>
-        <p>El mapa base proviene de Provita, mientras que la información sobre las refinerías y su capacidad de procesamiento procede de GEM y del Energy Institute, respectivamente.</p>
-        <p>Nota: Las instalaciones de Bajo Grande se encuentran dentro de Maracaibo, y las de Puerto La Cruz y San Roque están situadas en zonas residenciales; por tanto, debe tenerse en cuenta que la iluminación registrada en la planta incluye también la luz proveniente de la ciudad o localidades cercanas. Además, los apagones que duran días o semanas apenas alteran los resultados al utilizar promedios anuales; para perfeccionar este mapa, sería necesario contar con datos desglosados ​​mes a mes.</p>
+        <p>The map was built using Python via Colab. To obtain the VNP46A4 dataset from the NASA Black Marble package, I created an account and requested a token via NASA Earthdata website. 
+          The <a href="https://colab.research.google.com/drive/129yEIsRUaxkTPzIHFoCnau_bwLqLRLbF?usp=sharing" target="_blank" rel="noopener noreferrer">notebook</a>; is linked and available in the repository.</p>
       </div>
     </details>
   </article>
@@ -230,8 +226,8 @@
       <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>I used Rasterio to read the Global Solar and Global Wind Atlas GeoTIFF files, cut the layers to Venezuela’s map outline at about 909,000 km² and group them into classes (in steps of 0.2 kWh per kWp per day for solar and 10 percentage points for wind). Affine helped to map the pixels to the coordinates. The Provita state boundary file was used to add Guayana Esequiba.</p>
-        <p>The solar data (photovoltaic output layer at 30 arc-seconds, about 1 km) comes from the Global Solar Atlas (World Bank Group, ESMAP and Solargis). The wind layer (turbine class IEC 3, at about 250 m) comes from the Global Wind Atlas. IEC 3 was chosen because it gives the highest capacity factor on 99.9% of the territory.</p>
+        <p>The map was built using Python via Colab. The data was downloaded manually and uploaded to clean, merge and build the visualization. 
+          The <a href="https://colab.research.google.com/drive/1A-B6wbac9l8zjNE8Q0bm4tfZKW-gZYDZ?usp=sharing" target="_blank" rel="noopener noreferrer">notebook</a>; is linked and available in the repository.</p>
       </div>
     </details>
 
