@@ -117,6 +117,12 @@
     <p class="lede">The chart illustrates that, since 2010, Venezuela has held the world’s largest proven oil reserves, following exploration of the Orinoco Oil Belt. A 2009 report by the <a href="https://pubs.usgs.gov/publication/fs20093028" target="_blank" rel="noopener noreferrer">U.S. Geological Survey (USGS)</a> estimates that the Orinoco Oil Belt alone contains between 380-652 billion barrels of recoverable oil.</p>
     <div class="chart" id="Location2" data-label="Chart 2 goes here"></div>
     <p class="source">Sources: OPEC Annual Statistical Bulletin 2026, Table 3.1; share = country / world total. Figures as at year-end. OPEC’s figure for Canada excludes oil sands; the Eurasian republics are listed separately only from 1996.</p>
+    <details class="how">
+      <summary>Notes for replication</summary>
+      <div class="body">
+        <p>I downloaded the data from OPEC's Annual Statistical Bulletin 2026, Table 3.1.</p>
+      </div>
+    </details>
   </article>
  
   <!-- ===================== THE SYSTEM ===================== -->
@@ -133,7 +139,7 @@
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>The data is extracted from OPEC’s Annual Statistical Bulletin 2026. The share is calculated using Venezuela’s production divided by the world total for the same year, times 100, rounded to two decimals. Each year carries a historical note and are classified into four periods, coming from my own research and general background knowledge of Venezuelan history.</p>
+        <p>I downloaded the data from OPEC's Annual Statistical Bulletin 2026, Table 3.5, and calculated the Venezuela's share of production by dividing the world total for the specific year. I classified the years into four periods and included a historical note for each, coming from my own research and general background knowledge of Venezuelan history.</p>
       </div>
     </details>
   </article>
@@ -172,7 +178,7 @@
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>The data comes from the Energy Institute’s Statistical Review of World Energy 2026. Capacity starts in 1965 and throughput in 1980, so the chart’s range is from 1980 to 2025. Capacity not in use (gap) was calculated as capacity minus throughput, and the share in use is throughput divided by capacity.</p>
+        <p>I downloaded the capacity and throughput data from the Energy Institute's Statistical Review of World Energy 2026. The gap between both was calculated as capacity minus throughput, and the share in use is throughput divided by capacity.</p>
       </div>
     </details>
   </article>
@@ -187,9 +193,8 @@
     <details class="how">
       <summary>Notes for replication</summary>
       <div class="body">
-        <p>The left panel draws data for installed capacity and power generated coming from the EIA. Energy generation data was compared year by year from 1985 to 2024 with the Energy Institute’s data. The median difference in total generation is 2.5%.</p>
-        <p>Capacity is measured in million kW (= GW), and generation in billion kWh (= TWh). To compare them, generation was converted to average power: TWh in a year divided by 8.76 (the thousands of hours in a year) gives GW. “Capacity not producing power” is installed capacity minus average power generated.</p>
-        <p>The right panel shows operating capacity at a specific time in 2026 coming from a newspaper article from El Regional del Zulia. The article indicates a total installed capacity is 33,238 MW (18,006 MW thermoelectric, 15,137 MW hydroelectric, and 95 MW solar/wind). However, only 11,000–14,000 MW is actually delivered—just 33%–42% of total capacity—falling short of the 15,700–16,300 MW demand by over 3,000 MW. On the chart, solid bars represent minimum estimates while thin lines extend to the maximums, and solar/wind figures (95 MW installed; 0.40 MW operating) appear as flat lines because they are too small for a 36,000 MW scale.</p>
+        <p>The left panel shows the installed capacity and power generated data from the EIA, and cross-checked with the Energy Institute. Capacity was measured in million kW and generation in billion kWh, so I converted generation to average power: TWh in a year divided by 8.76 (the thousands of hours in a year) gives GW. The gap between capacity and production is calculated as installed capacity minus average power generated.</p>
+        <p>The right panel indicates operating capacity in November 2026, as reported by the newspaper El Regional del Zulia. The article reports a total installed capacity of 33,238 MW and only 11,000–14,000 MW of electricity actually delivered.</p>
       </div>
     </details>
   </article>
@@ -200,6 +205,7 @@
     <p>To find out why, I split the light around each refinery into three zones: the plant, its gas flares, and the surrounding area, to build an interactive map to explore the zones by year and consider the activity.</p>
     <div class="chart" id="Location7" data-label="Chart 7 goes here"></div>
     <p class="source">Sources: Night-time light: <a href="https://blackmarble.gsfc.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Black Marble</a>, product VNP46A4 (annual composite), from the VIIRS instrument on the Suomi NPP satellite, obtained from NASA’s LAADS DAAC. Reference: <a href="https://doi.org/10.1016/j.rse.2018.03.017" target="_blank" rel="noopener noreferrer">Román et al. (2018)</a>. Refinery throughput: Energy Institute, <a href="https://www.energyinst.org/statistical-review/home" target="_blank" rel="noopener noreferrer">Statistical Review of World Energy 2026</a> (includes data from ICIS and S&amp;P Global Energy). Locations of the refineries and upgraders (approximate): Wikipedia, the ends of Global Energy Monitor pipelines, and Mapcarta. Blackouts named under the year: <a href="https://www.pbs.org/newshour/world/most-of-venezuela-suffers-power-outage" target="_blank" rel="noopener noreferrer">March 2019</a> and <a href="https://www.pbs.org/newshour/world/venezuelan-government-blames-sabotage-as-capital-city-faces-major-power-outage" target="_blank" rel="noopener noreferrer">30 August 2024</a> (Associated Press, via PBS NewsHour). Country outline: boundary file supplied with the Global Solar Atlas download (World Bank Group). State boundaries and the Guayana Esequiba: Instituto Geográfico de Venezuela Simón Bolívar (IGVSB), via <a href="https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita’s geoportal</a>. The light was grouped into three zones around each plant and shown as a percentage of each place’s own usual level. International boundaries: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (public domain).</p>
+      <details class="how">
       <summary>Key finding</summary>
       <div class="body">
         <p>Normally, we would expect that higher luminosity would mean greater industrial activity. Yet, in Venezuela, I found the opposite: between 2012-2025, light tripled while crude processing fell 70% (a -0.90 correlation). This means that in the years where more crude was processed, there was less light.</p>
