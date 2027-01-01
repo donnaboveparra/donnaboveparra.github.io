@@ -70,7 +70,16 @@
         <summary>How all the data was managed</summary>
         <div class="body">
           <p>The data was obtained through Geoportal Provita, Natural Earth, GEM, Transparencia Venezuela, OPEC, EIA, IEA, Global Solar Atlas, Global Wind Atlas, NASA and Professor Carlos González’s public ESRI repository. All supplemented and cross-checked by public sources and satellite data.</p>
-          <p>In compliance with the PP434 syllabus and LSE's guidelines, LSE's Claude for Education was used for coding, debugging and data cleaning purposes only.</p>
+          <ul>
+          </ul>
+        </div>
+      </details>
+      <details class="how">
+        <summary>Use of generative AI</summary>
+        <div class="body">
+          <p>In compliance with the PP434 Automated Data Visualization syllabus and LSE's guidelines, LSE's Claude for Education was used for <strong>coding, debugging and data cleaning purposes only</strong>.
+             I manually reviewed, verified and updated all the materials.</p>
+          <p>Citation: Anthropic (2026). Claude [large language model], claude.ai.</p>
           <ul>
           </ul>
         </div>
@@ -267,14 +276,14 @@
  
 <!-- ===================== CHARTS: LOCATIONS AND vegaEmbed LINES ===================== -->
 <script>
-  // Put the file name of each chart here as they are finished.
-  // A chart with an empty name keeps its dashed frame.
+  // Each file name is added here.
+  // Note: A chart with an empty name keeps its dashed frame.
   let figure_1_spec = "project/venezuela-oil-map.json";                                        // 1. Geography and concessions
-  let figure_2_spec = "project/oil-reserves.json";                                                     // 2. Reserves
-  let figure_3_spec = "project/oil-production.json";                                                   // 3. Oil production over time
+  let figure_2_spec = "project/oil-reserves.json";                                             // 2. Reserves
+  let figure_3_spec = "project/oil-production.json";                                           // 3. Oil production over time
   let figure_4_spec = "project/venezuela-oil-infrastructure-map.json";                         // 4. Infrastructure network
-  let figure_5_spec = "project/oil-capacity.json";                                                     // 5. Refining capacity and throughput
-  let figure_6_spec = "project/vzla-electricity-capacity.json";                                        // 6. The electricity constraint
+  let figure_5_spec = "project/oil-capacity.json";                                             // 5. Refining capacity and throughput
+  let figure_6_spec = "project/vzla-electricity-capacity.json";                                // 6. The electricity constraint
   let figure_7_spec = "project/venezuela-refinery-lights-map.json";                            // 7. Satellite lights
   let figure_8_spec = "project/lights-vs-throughput.json";                                     // 7.1 Correlation
   let figure_9_spec = "project/venezuela-potential-map.json";                                  // 8. The policy proposal
@@ -291,7 +300,7 @@
   
  
   // ---------------------------------------------------------------------------------------
-  // Everything below makes the page work.
+  // Note: Everything below makes the page work.
   // ---------------------------------------------------------------------------------------
   function embedChart(selector, spec) {
     var frame = document.querySelector(selector);
