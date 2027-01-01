@@ -81,6 +81,16 @@
           </ul>
         </div>
       </details>
+      <details class="how">
+        <summary>Uso de inteligencia artificial</summary>
+        <div class="body">
+          <p>En cumplimiento con el programa de la asignatura PP434 Visualización Automatizada de Datos y las directrices de la LSE, se utilizó la herramienta «Claude for Education» de la LSE <strong>exclusivamente para tareas de programación, depuración de código y limpieza de datos</strong>. 
+             He revisado, verificado y actualizado manualmente todos los materiales.</p>
+          <p>Cita: Anthropic (2026). Claude [modelo de lenguaje de gran tamaño], claude.ai.</p>
+          <ul>
+          </ul>
+        </div>
+      </details>
     </div>
   </section>
  
@@ -98,10 +108,12 @@
       El tamaño de un yacimiento puede considerarse en función del <span class="tip" tabindex="0" aria-describedby="tip-oip">petróleo in situ<span class="tip-box" role="tooltip" id="tip-oip"><!-- EDIT THE DEFINITION HERE -->El volumen total estimado de crudo atrapado físicamente en el subsuelo.</span></span> y de las <span class="tip" tabindex="0" aria-describedby="tip-rec">reservas recuperables remanentes<span class="tip-box" role="tooltip" id="tip-rec"><!-- EDIT THE DEFINITION HERE -->La fracción que realmente puede extraerse a la superficie utilizando la tecnología actual.</span></span>.</p></p>
     <div class="chart fill" id="Location1" data-label="Aquí va el gráfico 1" style="--min-width: 640px"></div>
     <p class="source">Fuentes: Bloques: Ministerio de Energía y Petróleo a través de <a href=" https://geoportal.provita.org.ve/en/">Provita</a>; y capa de bloques de 2018, por el <a href="https://services8.arcgis.com/2jmdYNQsteiDSgjD/arcgis/rest/services/Bloques_FPO/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson">Prof. Carlos González</a>. Yacimientos y reservas: <a href="https://globalenergymonitor.org/projects/global-oil-gas-extraction-tracker/">Global Energy Monitor, Global Oil and Gas Extraction Tracker</a>, marzo de 2026 (CC BY 4.0). Concesiones: <a href="https://transparenciave.org/mapapetrolero/">Transparencia Venezuela</a>. Fronteras internacionales: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (dominio público).</p>    <details class="how">
+     <details class="how">
       <summary>Notas para la replicación</summary>
       <div class="body">
-        <p>Los límites estatales provienen de Provita. Los datos sobre los bloques petroleros se consolidaron utilizando información de Provita y de una investigación del profesor Carlos González. Todos los nombres fueron traducidos del español al inglés, conservando los caracteres especiales. La ubicación de los siguientes bloques se ajustó manualmente para corregir superposiciones con los límites estatales: Mene Grande, Catatumbo y La Ceiba (en el estado Zulia), así como los bloques I y IV de Moruy (situados en alta mar).</p>
-        <p>Agrupé las cuencas y subáreas, y posteriormente vinculé manualmente los operadores con sus respectivos países. Los bloques que carecen de polígono se representan mediante cuadrados o rectángulos aproximados. Dado que 34 yacimientos no contaban con coordenadas (latitud y longitud), estas fueron incorporadas manualmente a partir de datos satelitales. Cada yacimiento se asignó a un bloque específico, siguiendo este criterio: primero, verificando si se encontraba dentro del bloque; segundo, mediante el nombre del operador; y, por último, identificando el bloque más cercano.</p>
+        <p>El mapa se creó con Python mediante Colab. El
+            <a href="https://colab.research.google.com/drive/16-RenXgCWe9Pgq_9FVURBxCsvNG3NxkS?usp=sharing" target="_blank" rel="noopener noreferrer">notebook</a> está enlazado y también disponible en el repositorio. 
+            Descargué cada archivo manualmente (cuyos enlaces se incluyen en el propio archivo) y los subí para realizar la limpieza, la integración y el diseño de la visualización.</p>
       </div>
     </details>
   </article>
@@ -111,6 +123,12 @@
     <p class="lede">El gráfico muestra que, desde 2010, Venezuela posee las mayores reservas probadas de petróleo del mundo, tras la exploración de la Faja Petrolífera del Orinoco. Un informe de 2009 del Servicio Geológico de los Estados Unidos (USGS) estima que sólo la Faja del Orinoco contiene, por sí sola, entre 380 y 652 mil millones de barriles de petróleo recuperable.</p>
     <div class="chart" id="Location2" data-label="Aquí va el gráfico 2"></div>
     <p class="source">Fuente: Boletín Estadístico Anual de la OPEP 2026, cuadro 3.1; participación = país / total mundial. Cifras a cierre de año. La cifra de la OPEP para Canadá excluye las arenas bituminosas; las repúblicas euroasiáticas aparecen listadas por separado solo a partir de 1996.</p>
+    <details class="how">
+      <summary>Notas para la replicación</summary>
+      <div class="body">
+        <p>Descargué los datos de la tabla 3.5 del Boletín Estadístico Anual 2026 de la OPEP para el top 10 de países.</p>
+      </div>
+    </details>
   </article>
  
   <!-- ===================== EL SISTEMA ===================== -->
@@ -127,7 +145,7 @@
       <details class="how">
       <summary>Notas para la replicación</summary>
       <div class="body">
-        <p>Los datos provienen del Boletín Estadístico Anual de la OPEP 2026. La participación se calcula dividiendo la producción de Venezuela por el total mundial de ese mismo año, multiplicando el resultado por 100 y redondeando a dos decimales. Cada año incluye una nota histórica; estos datos se han clasificado en cuatro periodos, basados ​​en mi propia investigación y en conocimientos generales sobre la historia de Venezuela.</p>
+        <p>Descargué los datos de la tabla 3.5 del Boletín Estadístico Anual 2026 de la OPEP y calculé la participación de Venezuela en la producción mundial dividiendo su cifra entre el total mundial correspondiente a cada año. Clasifiqué los años en cuatro períodos e incluí una nota histórica para cada uno, basada en mi propia investigación y en mis conocimientos generales sobre la historia de Venezuela.</p>
       </div>
     </details>
   </article>
@@ -141,10 +159,12 @@
       <a href="https://ursaspace.com/node/974" target="_blank" rel="noopener noreferrer">Ursa Space</a>; las capacidades corresponden a la capacidad nominal. 
          Límites internacionales: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (dominio público). 
          Bloques: Ministerio de Energía y Petróleo a través de <a href=" https://geoportal.provita.org.ve/en/" target="_blank" rel="noopener noreferrer">Provita.</a></p>    <details class="how">
-    <summary>Notas para la replicación</summary>
-    <div class="body">
-      <p>Cada elemento se asignó a una región basándose en sus coordenadas, siguiendo los mismos criterios utilizados en la visualización n.º 1. Los datos de los rastreadores (trackers) de GEM se filtraron para incluir únicamente aquellos activos o proyectos situados en Venezuela (excluyendo, por tanto, dos gasoductos transfronterizos —el Transcaribeño y el proyecto Dragón—, así como el gasoducto Venezuela-Colombia, que fue cancelado).</p>
-    </div>
+     <details class="how">
+          <summary>Notas para la replicación</summary>
+          <div class="body">
+          <p>El mapa se elaboró ​​utilizando Python a través de Colab. Empleé los archivos de Provita para las manzanas —al igual que en la visualización n.º 1—, descargué manualmente el resto de los archivos y los subí todos. 
+          El <a href="https://colab.research.google.com/drive/1ASqzxvy9TCpXgR56_TRQjpmJFQ-QeFw4?usp=sharing" target="_blank" rel="noopener noreferrer">cuaderno</a> está enlazado y disponible en el repositorio.</p>
+          </div>
     </details>
     </article> 
  
@@ -163,7 +183,7 @@
     <details class="how">
       <summary>Notas para la replicación</summary>
       <div class="body">
-        <p>Los datos provienen del Statistical Review of World Energy 2026 del Energy Institute. Los datos de capacidad comienzan en 1965 y los de volumen procesado en 1980, por lo que el gráfico abarca el periodo de 1980 a 2025. La capacidad no utilizada (brecha) se calculó restando el volumen procesado a la capacidad, mientras que la proporción utilizada se obtuvo dividiendo el volumen procesado por la capacidad.</p>
+        <p>Descargué los datos de capacidad y volumen procesado de la publicación <i>Statistical Review of World Energy 2026</i> del Energy Institute. La brecha entre ambos se calculó restando el volumen procesado a la capacidad, y el porcentaje de utilización se obtuvo dividiendo el volumen procesado por la capacidad.</p>
       </div>
     </details>
   </article>
@@ -177,9 +197,8 @@
     <details class="how">
       <summary>Notas para la replicación</summary>
       <div class="body">
-        <p>El panel izquierdo muestra datos de capacidad instalada y potencia generada provenientes de la EIA. Los datos de generación de energía se compararon año por año, de 1985 a 2024, con los datos del Energy Institute. La diferencia mediana en la generación total es de 2,5&nbsp;%.</p>
-        <p>La capacidad se mide en millones de kW (= GW) y la generación en miles de millones de kWh (= TWh). Para compararlas, la generación se convirtió en potencia media: los TWh de un año divididos entre 8,76 (los miles de horas de un año) dan GW. La «capacidad que no genera electricidad» es la capacidad instalada menos la potencia media generada.</p>
-        <p>El panel derecho muestra la capacidad operativa en un momento específico de 2026, tomada de una nota del diario El Regional del Zulia. El artículo indica una capacidad instalada total de 33.238 MW (18.006 MW termoeléctrica, 15.137 MW hidroeléctrica y 95 MW solar/eólica). Sin embargo, solo se entregan realmente entre 11.000 y 14.000 MW —apenas del 33&nbsp;% al 42&nbsp;% de la capacidad total—, es decir, más de 3.000 MW por debajo de la demanda de 15.700–16.300 MW. En el gráfico, las barras sólidas representan las estimaciones mínimas y las líneas delgadas se extienden hasta los máximos; las cifras de energía solar y eólica (95 MW instalados; 0,40 MW operativos) aparecen como líneas planas porque son demasiado pequeñas para una escala de 36.000 MW.</p>
+        <p>El panel izquierdo muestra los datos de capacidad instalada y energía generada provenientes de la EIA, los cuales fueron contrastados con información del Energy Institute. La capacidad se midió en millones de kW y la generación en miles de millones de kWh; por ello, convertí la generación a potencia promedio: los TWh anuales divididos por 8,76 (el número de miles de horas en un año) dan como resultado GW. La brecha entre la capacidad y la producción se calcula restando la potencia promedio generada a la capacidad instalada.</p>
+        <p>El panel derecho indica la capacidad operativa en noviembre de 2026, según lo reportado por el periódico El Regional del Zulia. El artículo señala una capacidad instalada total de 33 238 MW, de la cual solo entre 11 000 y 14 000 MW de electricidad se suministran efectivamente.</p>
       </div>
     </details>
   </article>
@@ -195,14 +214,14 @@
         <p>Por lo general, se esperaría que una mayor luminosidad reflejara una mayor actividad industrial. Sin embargo, en Venezuela observé lo contrario: entre 2012-2025, la luminosidad se triplicó, mientras que el procesamiento de crudo cayó un 70% (una correlación de -0.90). Esto significa que, en los años en los que se procesó más crudo, hubo menos luminosidad.</p>
         <p>Esto apunta al llamado "<a href="https://oilandenergystream.com/noticias/3796" target="_blank" rel="noopener noreferrer">dilema del kilovatio</a>," ya que Venezuela se enfrenta a una marcada paradoja: la reactivación del sector petrolero choca con la dura realidad de un suministro eléctrico cada vez más escaso.</p>
         <div class="chart" id="Location8" data-label="Chart 8 goes here"></div>
+        <p>Nota: Bajo Grande, Puerto La Cruz y San Roque se encuentran en zonas residenciales. Por lo tanto, la luminosidad registrada en estas áreas podría incluir también la proveniente de zonas cercanas. Además, dado que se emplean promedios anuales, los cortes de energía que duran días o semanas tienen un impacto mínimo en los resultados aquí visualizados. Por estas razones, para obtener un mapa más preciso, serían necesarios datos desglosados ​​mes a mes.</p>
       </div>
     </details>
     <details class="how">
       <summary>Notas para la replicación</summary>
       <div class="body">
-        <p>El conjunto de datos VNP46A4 se obtuvo a través de la plataforma NASA Earthdata y el paquete de código abierto *blackmarblepy*. Los datos se promedian por píxel para todos los años analizados, considerando si el centro de cada píxel se sitúa dentro de las áreas delimitadas: la iluminación de la planta (en un radio de aproximadamente 1,5 km de la refinería), la quema de gas (*gas flaring*) y el entorno circundante (entre 5 y 10 km). Cada zona se representa como un porcentaje respecto a su nivel habitual de luminosidad: «iluminada» (60 % o más), «tenue» (30–60 %) y «oscura» (menos del 30 %). Para cada periodo, el valor promedio corresponde a la media de los porcentajes anuales registrados en dicho lapso; la variación se expresa mediante la desviación estándar —en puntos porcentuales—, lo que permite medir el grado de diferencia entre un año y otro.</p>
-        <p>El mapa base proviene de Provita, mientras que la información sobre las refinerías y su capacidad de procesamiento procede de GEM y del Energy Institute, respectivamente.</p>
-        <p>Nota: Las instalaciones de Bajo Grande se encuentran dentro de Maracaibo, y las de Puerto La Cruz y San Roque están situadas en zonas residenciales; por tanto, debe tenerse en cuenta que la «iluminación de la planta» incluye también la luz proveniente de la ciudad o localidades cercanas. Asimismo, los apagones que duran días o semanas apenas alteran los resultados al utilizar promedios anuales; para perfeccionar este mapa, sería necesario contar con datos desglosados mes a mes.</p>
+        <p>El mapa se elaboró ​​utilizando Python a través de Colab. Para obtener el conjunto de datos VNP46A4, perteneciente al paquete «Black Marble» de la NASA, creé una cuenta y solicité un token a través del sitio web de NASA Earthdata. 
+           El <a href="https://colab.research.google.com/drive/129yEIsRUaxkTPzIHFoCnau_bwLqLRLbF?usp=sharing" target="_blank" rel="noopener noreferrer">notebook</a> se encuentra enlazado y disponible en el repositorio.</p>
       </div>
     </details>
   </article>
@@ -223,7 +242,8 @@
       <details class="how">
       <summary>Notas para la replicación</summary>
       <div class="body">
-        <p>El mapa base proviene del archivo de límites del Global Solar Atlas, al que se han incorporado los límites estatales proporcionados por Provita para incluir la Guayana Esequiba. La capa solar (correspondiente a la producción fotovoltaica con una resolución de 30 segundos de arco, aproximadamente 1 km) proviene del Global Solar Atlas; por su parte, la capa eólica (clase de turbina IEC 3, con una resolución de unos 250 m) proviene del Global Wind Atlas. Ambas capas fueron recortadas para ajustarse al contorno de Venezuela, que abarca 909 000 km², y los valores promedio se agruparon en seis categorías: 0,2 kWh por kWp al día para la energía solar, y 10 puntos porcentuales para la energía eólica.</p>
+        <p>El mapa se elaboró ​​utilizando Python a través de Colab. Los datos se descargaron manualmente y se cargaron para realizar tareas de limpieza, combinación y creación de la visualización. 
+           El <a href="https://colab.research.google.com/drive/1A-B6wbac9l8zjNE8Q0bm4tfZKW-gZYDZ?usp=sharing" target="_blank" rel="noopener noreferrer">notebook</a> está enlazado y disponible en el repositorio.</p>
       </div>
     </details>
 
@@ -287,7 +307,7 @@
   embedChart('#Location9', figure_9_spec);
  
   // ---------------------------------------------------------------------------------------
-  // Everything below makes the page work
+  // Note: Everything below makes the page work
   // ---------------------------------------------------------------------------------------
   // Numbers and dates in Spanish (1.303 and 4,5): applied to the Spanish charts only, so an English chart shown as a fallback keeps its own format.
   var SPANISH = {
