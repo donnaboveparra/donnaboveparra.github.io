@@ -103,29 +103,28 @@
 
   <section class="piece dash-section">
     <div class="chart-description dash-note">
-      <h3>What stands out</h3>
+      <h3>Comparison with London</h3>
       <p>
         By 2024, London’s index stood at roughly 150, well ahead of Cardiff (135), Derry (123), 
-        Swansea (111), Belfast (109), Glasgow (104), and Edinburgh (101). 
+        Swansea (111), Belfast (109), Glasgow (104), and Edinburgh (101).
         Furthermore, the charts do not show a simple before-and-after pattern; 
         by the time Wales introduced the policy in 2020, Cardiff was already 36% above its 2018 baseline.
       </p>
 
       <h4>Limitations</h4>
       <ul>
-        <li><strong>Counts, not rates.</strong> The index follows the number of deaths and does not
-            adjust for population.</li>
-        <li><strong>Small numbers.</strong> Cardiff, Swansea and Derry have only a few dozen deaths a
-            year, so a difference of five or ten moves the line a lot.</li>
-        <li><strong>Year of registration.</strong> Deaths are counted when registered, not when they
+        <li><strong>Counts, not rates:</strong> The index follows the number of deaths and is not
+            adjusted for population.</li>
+        <li><strong>Small numbers:</strong> Cardiff, Swansea and Derry have only a few dozen deaths a
+            year, so a small difference may have a big impact on how the chart is visualized.</li>
+        <li><strong>Year of registration:</strong> Deaths are counted when registered, not as soon as they
             happened.</li>
-        <li><strong>Residents.</strong> Scotland&rsquo;s and Northern Ireland&rsquo;s figures include
-            non-residents; the ONS figures for Wales and London do not.</li>
-        <li><strong>Areas are not the same as cities.</strong> Derry&rsquo;s area includes Strabane,
+        <li><strong>Residents:</strong> Scotland&rsquo;s and Northern Ireland&rsquo;s figures include
+            non-residents; while the ONS figures for Wales and London do not.</li>
+        <li><strong>Areas are not the same as cities:</strong> Derry&rsquo;s area includes Strabane,
             and London is a whole region.</li>
-        <li><strong>Correlation, not cause.</strong> Other things changed at the same time,
-            including COVID-19 from 2020, so these charts are not indicative that the policy caused any
-            change.</li>
+        <li><strong>Correlation, not causation:</strong> It is necessary to note that the charts are not indicative
+          that the policy caused any change.</li>
       </ul>
 
       <h4>Data and code</h4>
@@ -134,7 +133,7 @@
         <a href="https://nrscotland.gov.uk/publications/alcohol-specific-deaths-2024" target="_blank" rel="noopener noreferrer">National Records of Scotland</a>,
         <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/bulletins/alcoholrelateddeathsintheunitedkingdom/registeredin2024" target="_blank" rel="noopener noreferrer">Office for National Statistics</a> and
         <a href="https://datavis.nisra.gov.uk/vitalStatistics/Alcohol_Specific_Deaths_2024.html" target="_blank" rel="noopener noreferrer">NISRA</a>.
-        The data was cleaned in Python through Colab and saved as six chart files (JSON) on GitHub. A loop in this page embeds each one.
+        The data was cleaned in Python through Colab and saved as six json files, a loop in this page embeds each one.
       </p>
       <p>
         <a href="https://colab.research.google.com/drive/1EsX3Id4vCwhuzixsIbi-meRJn4r9p7Uz?usp=sharing" target="_blank" rel="noopener noreferrer">Open the notebook in Google Colab</a>
@@ -149,8 +148,8 @@
 <footer id="footer" class="footer">
   <div>&copy; 2026 Donnatella Bove Parra</div>
   <div class="footer-links">
-    <a href="#">GitHub</a>
-    <a href="#">LinkedIn</a>
+    <a href="https://github.com/donnaboveparra">GitHub</a>
+    <a href="https://www.linkedin.com/in/donnatella-bove-parra/">LinkedIn</a>
   </div>
 </footer>
 
@@ -173,7 +172,7 @@ charts.forEach(chart => {
     .catch(error => {
       console.error("Could not load " + chart.spec, error);
       const place = document.querySelector(chart.location);
-      place.textContent = "Could not load " + chart.spec + ". Check that the file is on GitHub and that the address is right.";
+      place.textContent = "Could not load " + chart.spec + ". Note: Check that the file is on GitHub and that the address is right.";
       place.className = "dash-error";
     });
 });
